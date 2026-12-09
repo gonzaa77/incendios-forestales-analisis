@@ -1,0 +1,12 @@
+# Temporales de oficina y sistema
+~$*
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python y entornos
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
