@@ -29,6 +29,11 @@ Para este proyecto se eligió **Excel** como herramienta principal de limpieza d
 
 ### Problemas encontrados y cómo se resolvieron
 - **Filas vacías intercaladas:** se eliminaron las filas en blanco entre registros en todas las tablas para dejar una estructura tabular continua.
-- **Filas `Total` / `TOTAL` dentro de la tabla:** se retiraron de las tablas de datos para evitar sumar totales dos veces en etapas posteriores; los totales se calculan de forma dinámica en SQL o mediante medidas en Power BI.
+- **Inconsistencias en la columna `total` (`cant_focos_calor_jur_mes`):** se detectó que algunos totales anuales precalculados no coincidían con la suma de sus 12 meses. Se recalculó la columna `total` a partir de la suma mensual sin alterar ninguno de los valores mensuales originales.
+- **Filas `Total` / `TOTAL` dentro de las tablas:** se retiraron de las tablas generales para evitar sumar totales dos veces en etapas posteriores, dejando el cálculo dinámico para SQL o Power BI.
+- **Variantes en nombres de jurisdicciones (`cant_focos_calor_jur_mes`):** se estandarizaron nombres inconsistentes para asegurar cruces limpios entre tablas:
+  - `RíoNegro` → `Río Negro`
+  - `Stgo. del Estero` → `Santiago del Estero`
+  - `T. del Fuego` → `Tierra del Fuego`
+- **Corte temporal en 2026 (`cant_focos_calor_jur_mes`):** los registros de 2026 llegan hasta febrero; los meses de marzo a diciembre figuran sin datos. Se dejaron como celdas vacías (sin rellenar con `0`) para reflejar que aún no existen registros para esos meses y evitar distorsionar promedios o tendencias.
 - **Valores `"s/d"` y celdas vacías:** se estandarizaron como valores faltantes / vacíos (sin convertirlos en `0`) para no confundir "sin dato reportado" con "cero", asegurando que las columnas numéricas queden en formato numérico.
-- **Formato de años y meses:** se revisó la estructura en columnas de años (`2015–2026` y `2017–2026` según la tabla) y meses (`enero` a `diciembre`), normalizando encabezados y nombres de jurisdicciones/regiones.
