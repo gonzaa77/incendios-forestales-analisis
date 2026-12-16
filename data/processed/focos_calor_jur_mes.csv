@@ -1,0 +1,3457 @@
+jurisdiccion,ano,mes_numero,mes,cantidad_focos
+Buenos Aires,2015,1,enero,787
+Buenos Aires,2015,2,febrero,543
+Buenos Aires,2015,3,marzo,913
+Buenos Aires,2015,4,abril,836
+Buenos Aires,2015,5,mayo,455
+Buenos Aires,2015,6,junio,758
+Buenos Aires,2015,7,julio,824
+Buenos Aires,2015,8,agosto,463
+Buenos Aires,2015,9,septiembre,1062
+Buenos Aires,2015,10,octubre,441
+Buenos Aires,2015,11,noviembre,513
+Buenos Aires,2015,12,diciembre,672
+Buenos Aires,2016,1,enero,410
+Buenos Aires,2016,2,febrero,522
+Buenos Aires,2016,3,marzo,584
+Buenos Aires,2016,4,abril,242
+Buenos Aires,2016,5,mayo,162
+Buenos Aires,2016,6,junio,421
+Buenos Aires,2016,7,julio,300
+Buenos Aires,2016,8,agosto,1440
+Buenos Aires,2016,9,septiembre,900
+Buenos Aires,2016,10,octubre,345
+Buenos Aires,2016,11,noviembre,502
+Buenos Aires,2016,12,diciembre,3201
+Buenos Aires,2017,1,enero,2844
+Buenos Aires,2017,2,febrero,672
+Buenos Aires,2017,3,marzo,597
+Buenos Aires,2017,4,abril,494
+Buenos Aires,2017,5,mayo,353
+Buenos Aires,2017,6,junio,415
+Buenos Aires,2017,7,julio,449
+Buenos Aires,2017,8,agosto,564
+Buenos Aires,2017,9,septiembre,603
+Buenos Aires,2017,10,octubre,481
+Buenos Aires,2017,11,noviembre,465
+Buenos Aires,2017,12,diciembre,580
+Buenos Aires,2018,1,enero,864
+Buenos Aires,2018,2,febrero,2014
+Buenos Aires,2018,3,marzo,1291
+Buenos Aires,2018,4,abril,405
+Buenos Aires,2018,5,mayo,268
+Buenos Aires,2018,6,junio,559
+Buenos Aires,2018,7,julio,297
+Buenos Aires,2018,8,agosto,1154
+Buenos Aires,2018,9,septiembre,898
+Buenos Aires,2018,10,octubre,582
+Buenos Aires,2018,11,noviembre,391
+Buenos Aires,2018,12,diciembre,440
+Buenos Aires,2019,1,enero,827
+Buenos Aires,2019,2,febrero,816
+Buenos Aires,2019,3,marzo,519
+Buenos Aires,2019,4,abril,574
+Buenos Aires,2019,5,mayo,389
+Buenos Aires,2019,6,junio,320
+Buenos Aires,2019,7,julio,571
+Buenos Aires,2019,8,agosto,1145
+Buenos Aires,2019,9,septiembre,1473
+Buenos Aires,2019,10,octubre,492
+Buenos Aires,2019,11,noviembre,479
+Buenos Aires,2019,12,diciembre,681
+Buenos Aires,2020,1,enero,522
+Buenos Aires,2020,2,febrero,620
+Buenos Aires,2020,3,marzo,457
+Buenos Aires,2020,4,abril,470
+Buenos Aires,2020,5,mayo,483
+Buenos Aires,2020,6,junio,454
+Buenos Aires,2020,7,julio,897
+Buenos Aires,2020,8,agosto,2106
+Buenos Aires,2020,9,septiembre,1755
+Buenos Aires,2020,10,octubre,826
+Buenos Aires,2020,11,noviembre,696
+Buenos Aires,2020,12,diciembre,837
+Buenos Aires,2021,1,enero,1083
+Buenos Aires,2021,2,febrero,789
+Buenos Aires,2021,3,marzo,992
+Buenos Aires,2021,4,abril,637
+Buenos Aires,2021,5,mayo,704
+Buenos Aires,2021,6,junio,582
+Buenos Aires,2021,7,julio,1207
+Buenos Aires,2021,8,agosto,2020
+Buenos Aires,2021,9,septiembre,735
+Buenos Aires,2021,10,octubre,845
+Buenos Aires,2021,11,noviembre,707
+Buenos Aires,2021,12,diciembre,359
+Buenos Aires,2022,1,enero,1955
+Buenos Aires,2022,2,febrero,874
+Buenos Aires,2022,3,marzo,544
+Buenos Aires,2022,4,abril,634
+Buenos Aires,2022,5,mayo,502
+Buenos Aires,2022,6,junio,833
+Buenos Aires,2022,7,julio,754
+Buenos Aires,2022,8,agosto,1761
+Buenos Aires,2022,9,septiembre,1329
+Buenos Aires,2022,10,octubre,1230
+Buenos Aires,2022,11,noviembre,1192
+Buenos Aires,2022,12,diciembre,1300
+Buenos Aires,2023,1,enero,1779
+Buenos Aires,2023,2,febrero,1327
+Buenos Aires,2023,3,marzo,1186
+Buenos Aires,2023,4,abril,720
+Buenos Aires,2023,5,mayo,614
+Buenos Aires,2023,6,junio,528
+Buenos Aires,2023,7,julio,421
+Buenos Aires,2023,8,agosto,1250
+Buenos Aires,2023,9,septiembre,755
+Buenos Aires,2023,10,octubre,962
+Buenos Aires,2023,11,noviembre,668
+Buenos Aires,2023,12,diciembre,360
+Buenos Aires,2024,1,enero,573
+Buenos Aires,2024,2,febrero,594
+Buenos Aires,2024,3,marzo,371
+Buenos Aires,2024,4,abril,270
+Buenos Aires,2024,5,mayo,227
+Buenos Aires,2024,6,junio,222
+Buenos Aires,2024,7,julio,615
+Buenos Aires,2024,8,agosto,611
+Buenos Aires,2024,9,septiembre,758
+Buenos Aires,2024,10,octubre,672
+Buenos Aires,2024,11,noviembre,374
+Buenos Aires,2024,12,diciembre,564
+Buenos Aires,2025,1,enero,1051
+Buenos Aires,2025,2,febrero,488
+Buenos Aires,2025,3,marzo,371
+Buenos Aires,2025,4,abril,350
+Buenos Aires,2025,5,mayo,249
+Buenos Aires,2025,6,junio,397
+Buenos Aires,2025,7,julio,287
+Buenos Aires,2025,8,agosto,621
+Buenos Aires,2025,9,septiembre,567
+Buenos Aires,2025,10,octubre,446
+Buenos Aires,2025,11,noviembre,467
+Buenos Aires,2025,12,diciembre,1453
+Buenos Aires,2026,1,enero,1031
+Buenos Aires,2026,2,febrero,887
+Buenos Aires,2026,3,marzo,\N
+Buenos Aires,2026,4,abril,\N
+Buenos Aires,2026,5,mayo,\N
+Buenos Aires,2026,6,junio,\N
+Buenos Aires,2026,7,julio,\N
+Buenos Aires,2026,8,agosto,\N
+Buenos Aires,2026,9,septiembre,\N
+Buenos Aires,2026,10,octubre,\N
+Buenos Aires,2026,11,noviembre,\N
+Buenos Aires,2026,12,diciembre,\N
+CABA,2015,1,enero,0
+CABA,2015,2,febrero,0
+CABA,2015,3,marzo,0
+CABA,2015,4,abril,0
+CABA,2015,5,mayo,0
+CABA,2015,6,junio,1
+CABA,2015,7,julio,0
+CABA,2015,8,agosto,0
+CABA,2015,9,septiembre,1
+CABA,2015,10,octubre,0
+CABA,2015,11,noviembre,1
+CABA,2015,12,diciembre,0
+CABA,2016,1,enero,0
+CABA,2016,2,febrero,0
+CABA,2016,3,marzo,3
+CABA,2016,4,abril,0
+CABA,2016,5,mayo,1
+CABA,2016,6,junio,0
+CABA,2016,7,julio,1
+CABA,2016,8,agosto,1
+CABA,2016,9,septiembre,0
+CABA,2016,10,octubre,0
+CABA,2016,11,noviembre,0
+CABA,2016,12,diciembre,0
+CABA,2017,1,enero,0
+CABA,2017,2,febrero,0
+CABA,2017,3,marzo,0
+CABA,2017,4,abril,0
+CABA,2017,5,mayo,0
+CABA,2017,6,junio,0
+CABA,2017,7,julio,0
+CABA,2017,8,agosto,0
+CABA,2017,9,septiembre,0
+CABA,2017,10,octubre,0
+CABA,2017,11,noviembre,0
+CABA,2017,12,diciembre,0
+CABA,2018,1,enero,0
+CABA,2018,2,febrero,0
+CABA,2018,3,marzo,1
+CABA,2018,4,abril,0
+CABA,2018,5,mayo,0
+CABA,2018,6,junio,1
+CABA,2018,7,julio,0
+CABA,2018,8,agosto,0
+CABA,2018,9,septiembre,0
+CABA,2018,10,octubre,0
+CABA,2018,11,noviembre,0
+CABA,2018,12,diciembre,0
+CABA,2019,1,enero,0
+CABA,2019,2,febrero,0
+CABA,2019,3,marzo,0
+CABA,2019,4,abril,0
+CABA,2019,5,mayo,0
+CABA,2019,6,junio,0
+CABA,2019,7,julio,0
+CABA,2019,8,agosto,0
+CABA,2019,9,septiembre,1
+CABA,2019,10,octubre,0
+CABA,2019,11,noviembre,0
+CABA,2019,12,diciembre,0
+CABA,2020,1,enero,0
+CABA,2020,2,febrero,3
+CABA,2020,3,marzo,0
+CABA,2020,4,abril,0
+CABA,2020,5,mayo,0
+CABA,2020,6,junio,0
+CABA,2020,7,julio,0
+CABA,2020,8,agosto,0
+CABA,2020,9,septiembre,0
+CABA,2020,10,octubre,0
+CABA,2020,11,noviembre,2
+CABA,2020,12,diciembre,0
+CABA,2021,1,enero,0
+CABA,2021,2,febrero,0
+CABA,2021,3,marzo,1
+CABA,2021,4,abril,0
+CABA,2021,5,mayo,0
+CABA,2021,6,junio,0
+CABA,2021,7,julio,0
+CABA,2021,8,agosto,0
+CABA,2021,9,septiembre,0
+CABA,2021,10,octubre,0
+CABA,2021,11,noviembre,0
+CABA,2021,12,diciembre,0
+CABA,2022,1,enero,0
+CABA,2022,2,febrero,0
+CABA,2022,3,marzo,0
+CABA,2022,4,abril,0
+CABA,2022,5,mayo,0
+CABA,2022,6,junio,0
+CABA,2022,7,julio,0
+CABA,2022,8,agosto,0
+CABA,2022,9,septiembre,0
+CABA,2022,10,octubre,0
+CABA,2022,11,noviembre,0
+CABA,2022,12,diciembre,1
+CABA,2023,1,enero,4
+CABA,2023,2,febrero,0
+CABA,2023,3,marzo,0
+CABA,2023,4,abril,0
+CABA,2023,5,mayo,0
+CABA,2023,6,junio,0
+CABA,2023,7,julio,0
+CABA,2023,8,agosto,0
+CABA,2023,9,septiembre,0
+CABA,2023,10,octubre,0
+CABA,2023,11,noviembre,0
+CABA,2023,12,diciembre,2
+CABA,2024,1,enero,0
+CABA,2024,2,febrero,0
+CABA,2024,3,marzo,0
+CABA,2024,4,abril,0
+CABA,2024,5,mayo,0
+CABA,2024,6,junio,0
+CABA,2024,7,julio,0
+CABA,2024,8,agosto,0
+CABA,2024,9,septiembre,0
+CABA,2024,10,octubre,0
+CABA,2024,11,noviembre,0
+CABA,2024,12,diciembre,0
+CABA,2025,1,enero,1
+CABA,2025,2,febrero,0
+CABA,2025,3,marzo,0
+CABA,2025,4,abril,0
+CABA,2025,5,mayo,0
+CABA,2025,6,junio,0
+CABA,2025,7,julio,0
+CABA,2025,8,agosto,0
+CABA,2025,9,septiembre,0
+CABA,2025,10,octubre,0
+CABA,2025,11,noviembre,1
+CABA,2025,12,diciembre,3
+CABA,2026,1,enero,1
+CABA,2026,2,febrero,1
+CABA,2026,3,marzo,\N
+CABA,2026,4,abril,\N
+CABA,2026,5,mayo,\N
+CABA,2026,6,junio,\N
+CABA,2026,7,julio,\N
+CABA,2026,8,agosto,\N
+CABA,2026,9,septiembre,\N
+CABA,2026,10,octubre,\N
+CABA,2026,11,noviembre,\N
+CABA,2026,12,diciembre,\N
+Catamarca,2015,1,enero,6
+Catamarca,2015,2,febrero,4
+Catamarca,2015,3,marzo,3
+Catamarca,2015,4,abril,5
+Catamarca,2015,5,mayo,18
+Catamarca,2015,6,junio,24
+Catamarca,2015,7,julio,46
+Catamarca,2015,8,agosto,83
+Catamarca,2015,9,septiembre,173
+Catamarca,2015,10,octubre,274
+Catamarca,2015,11,noviembre,44
+Catamarca,2015,12,diciembre,42
+Catamarca,2016,1,enero,10
+Catamarca,2016,2,febrero,7
+Catamarca,2016,3,marzo,9
+Catamarca,2016,4,abril,12
+Catamarca,2016,5,mayo,8
+Catamarca,2016,6,junio,21
+Catamarca,2016,7,julio,69
+Catamarca,2016,8,agosto,156
+Catamarca,2016,9,septiembre,417
+Catamarca,2016,10,octubre,150
+Catamarca,2016,11,noviembre,486
+Catamarca,2016,12,diciembre,46
+Catamarca,2017,1,enero,79
+Catamarca,2017,2,febrero,65
+Catamarca,2017,3,marzo,6
+Catamarca,2017,4,abril,21
+Catamarca,2017,5,mayo,31
+Catamarca,2017,6,junio,24
+Catamarca,2017,7,julio,77
+Catamarca,2017,8,agosto,201
+Catamarca,2017,9,septiembre,180
+Catamarca,2017,10,octubre,424
+Catamarca,2017,11,noviembre,1749
+Catamarca,2017,12,diciembre,31
+Catamarca,2018,1,enero,29
+Catamarca,2018,2,febrero,11
+Catamarca,2018,3,marzo,36
+Catamarca,2018,4,abril,15
+Catamarca,2018,5,mayo,29
+Catamarca,2018,6,junio,86
+Catamarca,2018,7,julio,65
+Catamarca,2018,8,agosto,191
+Catamarca,2018,9,septiembre,382
+Catamarca,2018,10,octubre,49
+Catamarca,2018,11,noviembre,70
+Catamarca,2018,12,diciembre,30
+Catamarca,2019,1,enero,22
+Catamarca,2019,2,febrero,10
+Catamarca,2019,3,marzo,26
+Catamarca,2019,4,abril,12
+Catamarca,2019,5,mayo,27
+Catamarca,2019,6,junio,58
+Catamarca,2019,7,julio,39
+Catamarca,2019,8,agosto,217
+Catamarca,2019,9,septiembre,252
+Catamarca,2019,10,octubre,284
+Catamarca,2019,11,noviembre,103
+Catamarca,2019,12,diciembre,117
+Catamarca,2020,1,enero,22
+Catamarca,2020,2,febrero,19
+Catamarca,2020,3,marzo,105
+Catamarca,2020,4,abril,13
+Catamarca,2020,5,mayo,43
+Catamarca,2020,6,junio,120
+Catamarca,2020,7,julio,227
+Catamarca,2020,8,agosto,973
+Catamarca,2020,9,septiembre,292
+Catamarca,2020,10,octubre,318
+Catamarca,2020,11,noviembre,134
+Catamarca,2020,12,diciembre,72
+Catamarca,2021,1,enero,33
+Catamarca,2021,2,febrero,8
+Catamarca,2021,3,marzo,14
+Catamarca,2021,4,abril,9
+Catamarca,2021,5,mayo,34
+Catamarca,2021,6,junio,32
+Catamarca,2021,7,julio,145
+Catamarca,2021,8,agosto,271
+Catamarca,2021,9,septiembre,178
+Catamarca,2021,10,octubre,550
+Catamarca,2021,11,noviembre,41
+Catamarca,2021,12,diciembre,15
+Catamarca,2022,1,enero,160
+Catamarca,2022,2,febrero,20
+Catamarca,2022,3,marzo,31
+Catamarca,2022,4,abril,33
+Catamarca,2022,5,mayo,23
+Catamarca,2022,6,junio,59
+Catamarca,2022,7,julio,437
+Catamarca,2022,8,agosto,254
+Catamarca,2022,9,septiembre,227
+Catamarca,2022,10,octubre,139
+Catamarca,2022,11,noviembre,309
+Catamarca,2022,12,diciembre,42
+Catamarca,2023,1,enero,51
+Catamarca,2023,2,febrero,46
+Catamarca,2023,3,marzo,12
+Catamarca,2023,4,abril,23
+Catamarca,2023,5,mayo,23
+Catamarca,2023,6,junio,44
+Catamarca,2023,7,julio,37
+Catamarca,2023,8,agosto,101
+Catamarca,2023,9,septiembre,59
+Catamarca,2023,10,octubre,236
+Catamarca,2023,11,noviembre,94
+Catamarca,2023,12,diciembre,78
+Catamarca,2024,1,enero,30
+Catamarca,2024,2,febrero,12
+Catamarca,2024,3,marzo,12
+Catamarca,2024,4,abril,58
+Catamarca,2024,5,mayo,18
+Catamarca,2024,6,junio,22
+Catamarca,2024,7,julio,85
+Catamarca,2024,8,agosto,119
+Catamarca,2024,9,septiembre,263
+Catamarca,2024,10,octubre,71
+Catamarca,2024,11,noviembre,44
+Catamarca,2024,12,diciembre,36
+Catamarca,2025,1,enero,77
+Catamarca,2025,2,febrero,29
+Catamarca,2025,3,marzo,9
+Catamarca,2025,4,abril,11
+Catamarca,2025,5,mayo,26
+Catamarca,2025,6,junio,16
+Catamarca,2025,7,julio,138
+Catamarca,2025,8,agosto,133
+Catamarca,2025,9,septiembre,113
+Catamarca,2025,10,octubre,128
+Catamarca,2025,11,noviembre,146
+Catamarca,2025,12,diciembre,44
+Catamarca,2026,1,enero,34
+Catamarca,2026,2,febrero,24
+Catamarca,2026,3,marzo,\N
+Catamarca,2026,4,abril,\N
+Catamarca,2026,5,mayo,\N
+Catamarca,2026,6,junio,\N
+Catamarca,2026,7,julio,\N
+Catamarca,2026,8,agosto,\N
+Catamarca,2026,9,septiembre,\N
+Catamarca,2026,10,octubre,\N
+Catamarca,2026,11,noviembre,\N
+Catamarca,2026,12,diciembre,\N
+Chaco,2015,1,enero,140
+Chaco,2015,2,febrero,169
+Chaco,2015,3,marzo,574
+Chaco,2015,4,abril,178
+Chaco,2015,5,mayo,105
+Chaco,2015,6,junio,402
+Chaco,2015,7,julio,1211
+Chaco,2015,8,agosto,1833
+Chaco,2015,9,septiembre,3996
+Chaco,2015,10,octubre,1519
+Chaco,2015,11,noviembre,261
+Chaco,2015,12,diciembre,310
+Chaco,2016,1,enero,765
+Chaco,2016,2,febrero,164
+Chaco,2016,3,marzo,123
+Chaco,2016,4,abril,87
+Chaco,2016,5,mayo,140
+Chaco,2016,6,junio,731
+Chaco,2016,7,julio,1539
+Chaco,2016,8,agosto,5715
+Chaco,2016,9,septiembre,3833
+Chaco,2016,10,octubre,376
+Chaco,2016,11,noviembre,375
+Chaco,2016,12,diciembre,83
+Chaco,2017,1,enero,204
+Chaco,2017,2,febrero,204
+Chaco,2017,3,marzo,103
+Chaco,2017,4,abril,47
+Chaco,2017,5,mayo,31
+Chaco,2017,6,junio,224
+Chaco,2017,7,julio,4155
+Chaco,2017,8,agosto,5111
+Chaco,2017,9,septiembre,1933
+Chaco,2017,10,octubre,1739
+Chaco,2017,11,noviembre,1753
+Chaco,2017,12,diciembre,1952
+Chaco,2018,1,enero,670
+Chaco,2018,2,febrero,132
+Chaco,2018,3,marzo,179
+Chaco,2018,4,abril,603
+Chaco,2018,5,mayo,149
+Chaco,2018,6,junio,348
+Chaco,2018,7,julio,873
+Chaco,2018,8,agosto,5448
+Chaco,2018,9,septiembre,3717
+Chaco,2018,10,octubre,564
+Chaco,2018,11,noviembre,217
+Chaco,2018,12,diciembre,354
+Chaco,2019,1,enero,50
+Chaco,2019,2,febrero,155
+Chaco,2019,3,marzo,234
+Chaco,2019,4,abril,67
+Chaco,2019,5,mayo,22
+Chaco,2019,6,junio,286
+Chaco,2019,7,julio,852
+Chaco,2019,8,agosto,4114
+Chaco,2019,9,septiembre,5541
+Chaco,2019,10,octubre,2315
+Chaco,2019,11,noviembre,667
+Chaco,2019,12,diciembre,898
+Chaco,2020,1,enero,415
+Chaco,2020,2,febrero,953
+Chaco,2020,3,marzo,3129
+Chaco,2020,4,abril,2297
+Chaco,2020,5,mayo,1585
+Chaco,2020,6,junio,2761
+Chaco,2020,7,julio,4060
+Chaco,2020,8,agosto,12880
+Chaco,2020,9,septiembre,11064
+Chaco,2020,10,octubre,6365
+Chaco,2020,11,noviembre,2187
+Chaco,2020,12,diciembre,682
+Chaco,2021,1,enero,427
+Chaco,2021,2,febrero,371
+Chaco,2021,3,marzo,484
+Chaco,2021,4,abril,145
+Chaco,2021,5,mayo,244
+Chaco,2021,6,junio,233
+Chaco,2021,7,julio,1921
+Chaco,2021,8,agosto,4472
+Chaco,2021,9,septiembre,2981
+Chaco,2021,10,octubre,1845
+Chaco,2021,11,noviembre,275
+Chaco,2021,12,diciembre,316
+Chaco,2022,1,enero,2937
+Chaco,2022,2,febrero,1917
+Chaco,2022,3,marzo,341
+Chaco,2022,4,abril,153
+Chaco,2022,5,mayo,272
+Chaco,2022,6,junio,296
+Chaco,2022,7,julio,743
+Chaco,2022,8,agosto,3600
+Chaco,2022,9,septiembre,3905
+Chaco,2022,10,octubre,2485
+Chaco,2022,11,noviembre,1722
+Chaco,2022,12,diciembre,1194
+Chaco,2023,1,enero,1187
+Chaco,2023,2,febrero,700
+Chaco,2023,3,marzo,680
+Chaco,2023,4,abril,362
+Chaco,2023,5,mayo,379
+Chaco,2023,6,junio,513
+Chaco,2023,7,julio,1330
+Chaco,2023,8,agosto,4497
+Chaco,2023,9,septiembre,2608
+Chaco,2023,10,octubre,2444
+Chaco,2023,11,noviembre,831
+Chaco,2023,12,diciembre,312
+Chaco,2024,1,enero,362
+Chaco,2024,2,febrero,547
+Chaco,2024,3,marzo,922
+Chaco,2024,4,abril,131
+Chaco,2024,5,mayo,318
+Chaco,2024,6,junio,917
+Chaco,2024,7,julio,2029
+Chaco,2024,8,agosto,5038
+Chaco,2024,9,septiembre,4451
+Chaco,2024,10,octubre,1783
+Chaco,2024,11,noviembre,674
+Chaco,2024,12,diciembre,374
+Chaco,2025,1,enero,1768
+Chaco,2025,2,febrero,3406
+Chaco,2025,3,marzo,2355
+Chaco,2025,4,abril,548
+Chaco,2025,5,mayo,146
+Chaco,2025,6,junio,293
+Chaco,2025,7,julio,761
+Chaco,2025,8,agosto,2209
+Chaco,2025,9,septiembre,2197
+Chaco,2025,10,octubre,1202
+Chaco,2025,11,noviembre,962
+Chaco,2025,12,diciembre,366
+Chaco,2026,1,enero,321
+Chaco,2026,2,febrero,515
+Chaco,2026,3,marzo,\N
+Chaco,2026,4,abril,\N
+Chaco,2026,5,mayo,\N
+Chaco,2026,6,junio,\N
+Chaco,2026,7,julio,\N
+Chaco,2026,8,agosto,\N
+Chaco,2026,9,septiembre,\N
+Chaco,2026,10,octubre,\N
+Chaco,2026,11,noviembre,\N
+Chaco,2026,12,diciembre,\N
+Chubut,2015,1,enero,169
+Chubut,2015,2,febrero,3963
+Chubut,2015,3,marzo,1870
+Chubut,2015,4,abril,24
+Chubut,2015,5,mayo,11
+Chubut,2015,6,junio,13
+Chubut,2015,7,julio,9
+Chubut,2015,8,agosto,17
+Chubut,2015,9,septiembre,10
+Chubut,2015,10,octubre,64
+Chubut,2015,11,noviembre,127
+Chubut,2015,12,diciembre,16
+Chubut,2016,1,enero,280
+Chubut,2016,2,febrero,269
+Chubut,2016,3,marzo,1188
+Chubut,2016,4,abril,18
+Chubut,2016,5,mayo,9
+Chubut,2016,6,junio,12
+Chubut,2016,7,julio,6
+Chubut,2016,8,agosto,15
+Chubut,2016,9,septiembre,29
+Chubut,2016,10,octubre,5
+Chubut,2016,11,noviembre,10
+Chubut,2016,12,diciembre,594
+Chubut,2017,1,enero,65
+Chubut,2017,2,febrero,39
+Chubut,2017,3,marzo,5
+Chubut,2017,4,abril,7
+Chubut,2017,5,mayo,7
+Chubut,2017,6,junio,3
+Chubut,2017,7,julio,5
+Chubut,2017,8,agosto,4
+Chubut,2017,9,septiembre,6
+Chubut,2017,10,octubre,4
+Chubut,2017,11,noviembre,21
+Chubut,2017,12,diciembre,53
+Chubut,2018,1,enero,34
+Chubut,2018,2,febrero,99
+Chubut,2018,3,marzo,15
+Chubut,2018,4,abril,10
+Chubut,2018,5,mayo,6
+Chubut,2018,6,junio,12
+Chubut,2018,7,julio,10
+Chubut,2018,8,agosto,20
+Chubut,2018,9,septiembre,2
+Chubut,2018,10,octubre,14
+Chubut,2018,11,noviembre,13
+Chubut,2018,12,diciembre,11
+Chubut,2019,1,enero,129
+Chubut,2019,2,febrero,574
+Chubut,2019,3,marzo,15
+Chubut,2019,4,abril,17
+Chubut,2019,5,mayo,12
+Chubut,2019,6,junio,7
+Chubut,2019,7,julio,12
+Chubut,2019,8,agosto,36
+Chubut,2019,9,septiembre,27
+Chubut,2019,10,octubre,32
+Chubut,2019,11,noviembre,52
+Chubut,2019,12,diciembre,8
+Chubut,2020,1,enero,27
+Chubut,2020,2,febrero,119
+Chubut,2020,3,marzo,40
+Chubut,2020,4,abril,9
+Chubut,2020,5,mayo,11
+Chubut,2020,6,junio,2
+Chubut,2020,7,julio,3
+Chubut,2020,8,agosto,19
+Chubut,2020,9,septiembre,14
+Chubut,2020,10,octubre,69
+Chubut,2020,11,noviembre,18
+Chubut,2020,12,diciembre,27
+Chubut,2021,1,enero,31
+Chubut,2021,2,febrero,400
+Chubut,2021,3,marzo,324
+Chubut,2021,4,abril,0
+Chubut,2021,5,mayo,13
+Chubut,2021,6,junio,18
+Chubut,2021,7,julio,9
+Chubut,2021,8,agosto,7
+Chubut,2021,9,septiembre,19
+Chubut,2021,10,octubre,12
+Chubut,2021,11,noviembre,17
+Chubut,2021,12,diciembre,9
+Chubut,2022,1,enero,821
+Chubut,2022,2,febrero,14
+Chubut,2022,3,marzo,6
+Chubut,2022,4,abril,7
+Chubut,2022,5,mayo,4
+Chubut,2022,6,junio,9
+Chubut,2022,7,julio,6
+Chubut,2022,8,agosto,10
+Chubut,2022,9,septiembre,17
+Chubut,2022,10,octubre,18
+Chubut,2022,11,noviembre,9
+Chubut,2022,12,diciembre,7
+Chubut,2023,1,enero,51
+Chubut,2023,2,febrero,469
+Chubut,2023,3,marzo,15
+Chubut,2023,4,abril,5
+Chubut,2023,5,mayo,8
+Chubut,2023,6,junio,1
+Chubut,2023,7,julio,5
+Chubut,2023,8,agosto,25
+Chubut,2023,9,septiembre,12
+Chubut,2023,10,octubre,31
+Chubut,2023,11,noviembre,7
+Chubut,2023,12,diciembre,73
+Chubut,2024,1,enero,414
+Chubut,2024,2,febrero,399
+Chubut,2024,3,marzo,13
+Chubut,2024,4,abril,11
+Chubut,2024,5,mayo,1
+Chubut,2024,6,junio,1
+Chubut,2024,7,julio,4
+Chubut,2024,8,agosto,7
+Chubut,2024,9,septiembre,2
+Chubut,2024,10,octubre,25
+Chubut,2024,11,noviembre,2
+Chubut,2024,12,diciembre,2
+Chubut,2025,1,enero,849
+Chubut,2025,2,febrero,843
+Chubut,2025,3,marzo,20
+Chubut,2025,4,abril,20
+Chubut,2025,5,mayo,8
+Chubut,2025,6,junio,5
+Chubut,2025,7,julio,4
+Chubut,2025,8,agosto,12
+Chubut,2025,9,septiembre,21
+Chubut,2025,10,octubre,13
+Chubut,2025,11,noviembre,167
+Chubut,2025,12,diciembre,691
+Chubut,2026,1,enero,7002
+Chubut,2026,2,febrero,1157
+Chubut,2026,3,marzo,\N
+Chubut,2026,4,abril,\N
+Chubut,2026,5,mayo,\N
+Chubut,2026,6,junio,\N
+Chubut,2026,7,julio,\N
+Chubut,2026,8,agosto,\N
+Chubut,2026,9,septiembre,\N
+Chubut,2026,10,octubre,\N
+Chubut,2026,11,noviembre,\N
+Chubut,2026,12,diciembre,\N
+Corrientes,2015,1,enero,71
+Corrientes,2015,2,febrero,385
+Corrientes,2015,3,marzo,683
+Corrientes,2015,4,abril,1852
+Corrientes,2015,5,mayo,702
+Corrientes,2015,6,junio,743
+Corrientes,2015,7,julio,1943
+Corrientes,2015,8,agosto,2638
+Corrientes,2015,9,septiembre,3362
+Corrientes,2015,10,octubre,508
+Corrientes,2015,11,noviembre,62
+Corrientes,2015,12,diciembre,53
+Corrientes,2016,1,enero,272
+Corrientes,2016,2,febrero,201
+Corrientes,2016,3,marzo,493
+Corrientes,2016,4,abril,160
+Corrientes,2016,5,mayo,194
+Corrientes,2016,6,junio,1156
+Corrientes,2016,7,julio,1917
+Corrientes,2016,8,agosto,6095
+Corrientes,2016,9,septiembre,3147
+Corrientes,2016,10,octubre,525
+Corrientes,2016,11,noviembre,238
+Corrientes,2016,12,diciembre,187
+Corrientes,2017,1,enero,150
+Corrientes,2017,2,febrero,165
+Corrientes,2017,3,marzo,299
+Corrientes,2017,4,abril,310
+Corrientes,2017,5,mayo,96
+Corrientes,2017,6,junio,370
+Corrientes,2017,7,julio,3397
+Corrientes,2017,8,agosto,3392
+Corrientes,2017,9,septiembre,576
+Corrientes,2017,10,octubre,442
+Corrientes,2017,11,noviembre,774
+Corrientes,2017,12,diciembre,1172
+Corrientes,2018,1,enero,1139
+Corrientes,2018,2,febrero,786
+Corrientes,2018,3,marzo,1112
+Corrientes,2018,4,abril,873
+Corrientes,2018,5,mayo,345
+Corrientes,2018,6,junio,439
+Corrientes,2018,7,julio,726
+Corrientes,2018,8,agosto,5159
+Corrientes,2018,9,septiembre,2319
+Corrientes,2018,10,octubre,460
+Corrientes,2018,11,noviembre,184
+Corrientes,2018,12,diciembre,174
+Corrientes,2019,1,enero,36
+Corrientes,2019,2,febrero,406
+Corrientes,2019,3,marzo,865
+Corrientes,2019,4,abril,575
+Corrientes,2019,5,mayo,94
+Corrientes,2019,6,junio,505
+Corrientes,2019,7,julio,2569
+Corrientes,2019,8,agosto,6516
+Corrientes,2019,9,septiembre,3815
+Corrientes,2019,10,octubre,1086
+Corrientes,2019,11,noviembre,172
+Corrientes,2019,12,diciembre,318
+Corrientes,2020,1,enero,463
+Corrientes,2020,2,febrero,1567
+Corrientes,2020,3,marzo,2415
+Corrientes,2020,4,abril,4140
+Corrientes,2020,5,mayo,2531
+Corrientes,2020,6,junio,2222
+Corrientes,2020,7,julio,4228
+Corrientes,2020,8,agosto,13705
+Corrientes,2020,9,septiembre,4638
+Corrientes,2020,10,octubre,2268
+Corrientes,2020,11,noviembre,3411
+Corrientes,2020,12,diciembre,249
+Corrientes,2021,1,enero,578
+Corrientes,2021,2,febrero,379
+Corrientes,2021,3,marzo,1127
+Corrientes,2021,4,abril,990
+Corrientes,2021,5,mayo,1083
+Corrientes,2021,6,junio,703
+Corrientes,2021,7,julio,3326
+Corrientes,2021,8,agosto,4894
+Corrientes,2021,9,septiembre,1874
+Corrientes,2021,10,octubre,1330
+Corrientes,2021,11,noviembre,496
+Corrientes,2021,12,diciembre,445
+Corrientes,2022,1,enero,14067
+Corrientes,2022,2,febrero,23866
+Corrientes,2022,3,marzo,1328
+Corrientes,2022,4,abril,323
+Corrientes,2022,5,mayo,529
+Corrientes,2022,6,junio,410
+Corrientes,2022,7,julio,440
+Corrientes,2022,8,agosto,1055
+Corrientes,2022,9,septiembre,1140
+Corrientes,2022,10,octubre,406
+Corrientes,2022,11,noviembre,558
+Corrientes,2022,12,diciembre,1735
+Corrientes,2023,1,enero,3105
+Corrientes,2023,2,febrero,8471
+Corrientes,2023,3,marzo,2548
+Corrientes,2023,4,abril,1842
+Corrientes,2023,5,mayo,1356
+Corrientes,2023,6,junio,815
+Corrientes,2023,7,julio,1300
+Corrientes,2023,8,agosto,3586
+Corrientes,2023,9,septiembre,435
+Corrientes,2023,10,octubre,393
+Corrientes,2023,11,noviembre,33
+Corrientes,2023,12,diciembre,44
+Corrientes,2024,1,enero,139
+Corrientes,2024,2,febrero,344
+Corrientes,2024,3,marzo,596
+Corrientes,2024,4,abril,269
+Corrientes,2024,5,mayo,303
+Corrientes,2024,6,junio,1313
+Corrientes,2024,7,julio,2754
+Corrientes,2024,8,agosto,3890
+Corrientes,2024,9,septiembre,2740
+Corrientes,2024,10,octubre,992
+Corrientes,2024,11,noviembre,414
+Corrientes,2024,12,diciembre,339
+Corrientes,2025,1,enero,1404
+Corrientes,2025,2,febrero,3437
+Corrientes,2025,3,marzo,3467
+Corrientes,2025,4,abril,2169
+Corrientes,2025,5,mayo,1093
+Corrientes,2025,6,junio,392
+Corrientes,2025,7,julio,1179
+Corrientes,2025,8,agosto,3582
+Corrientes,2025,9,septiembre,1176
+Corrientes,2025,10,octubre,648
+Corrientes,2025,11,noviembre,257
+Corrientes,2025,12,diciembre,180
+Corrientes,2026,1,enero,216
+Corrientes,2026,2,febrero,788
+Corrientes,2026,3,marzo,\N
+Corrientes,2026,4,abril,\N
+Corrientes,2026,5,mayo,\N
+Corrientes,2026,6,junio,\N
+Corrientes,2026,7,julio,\N
+Corrientes,2026,8,agosto,\N
+Corrientes,2026,9,septiembre,\N
+Corrientes,2026,10,octubre,\N
+Corrientes,2026,11,noviembre,\N
+Corrientes,2026,12,diciembre,\N
+Córdoba,2015,1,enero,66
+Córdoba,2015,2,febrero,37
+Córdoba,2015,3,marzo,61
+Córdoba,2015,4,abril,129
+Córdoba,2015,5,mayo,68
+Córdoba,2015,6,junio,198
+Córdoba,2015,7,julio,336
+Córdoba,2015,8,agosto,701
+Córdoba,2015,9,septiembre,382
+Córdoba,2015,10,octubre,285
+Córdoba,2015,11,noviembre,125
+Córdoba,2015,12,diciembre,144
+Córdoba,2016,1,enero,109
+Córdoba,2016,2,febrero,57
+Córdoba,2016,3,marzo,44
+Córdoba,2016,4,abril,25
+Córdoba,2016,5,mayo,24
+Córdoba,2016,6,junio,80
+Córdoba,2016,7,julio,152
+Córdoba,2016,8,agosto,279
+Córdoba,2016,9,septiembre,363
+Córdoba,2016,10,octubre,227
+Córdoba,2016,11,noviembre,497
+Córdoba,2016,12,diciembre,196
+Córdoba,2017,1,enero,84
+Córdoba,2017,2,febrero,56
+Córdoba,2017,3,marzo,87
+Córdoba,2017,4,abril,98
+Córdoba,2017,5,mayo,81
+Córdoba,2017,6,junio,209
+Córdoba,2017,7,julio,614
+Córdoba,2017,8,agosto,843
+Córdoba,2017,9,septiembre,565
+Córdoba,2017,10,octubre,621
+Córdoba,2017,11,noviembre,1286
+Córdoba,2017,12,diciembre,194
+Córdoba,2018,1,enero,140
+Córdoba,2018,2,febrero,237
+Córdoba,2018,3,marzo,441
+Córdoba,2018,4,abril,131
+Córdoba,2018,5,mayo,56
+Córdoba,2018,6,junio,145
+Córdoba,2018,7,julio,229
+Córdoba,2018,8,agosto,694
+Córdoba,2018,9,septiembre,529
+Córdoba,2018,10,octubre,458
+Córdoba,2018,11,noviembre,89
+Córdoba,2018,12,diciembre,92
+Córdoba,2019,1,enero,74
+Córdoba,2019,2,febrero,52
+Córdoba,2019,3,marzo,53
+Córdoba,2019,4,abril,48
+Córdoba,2019,5,mayo,28
+Córdoba,2019,6,junio,143
+Córdoba,2019,7,julio,191
+Córdoba,2019,8,agosto,550
+Córdoba,2019,9,septiembre,1331
+Córdoba,2019,10,octubre,122
+Córdoba,2019,11,noviembre,257
+Córdoba,2019,12,diciembre,292
+Córdoba,2020,1,enero,305
+Córdoba,2020,2,febrero,109
+Córdoba,2020,3,marzo,115
+Córdoba,2020,4,abril,197
+Córdoba,2020,5,mayo,628
+Córdoba,2020,6,junio,301
+Córdoba,2020,7,julio,567
+Córdoba,2020,8,agosto,2916
+Córdoba,2020,9,septiembre,5786
+Córdoba,2020,10,octubre,4204
+Córdoba,2020,11,noviembre,540
+Córdoba,2020,12,diciembre,202
+Córdoba,2021,1,enero,78
+Córdoba,2021,2,febrero,43
+Córdoba,2021,3,marzo,62
+Córdoba,2021,4,abril,51
+Córdoba,2021,5,mayo,103
+Córdoba,2021,6,junio,55
+Córdoba,2021,7,julio,384
+Córdoba,2021,8,agosto,466
+Córdoba,2021,9,septiembre,278
+Córdoba,2021,10,octubre,2033
+Córdoba,2021,11,noviembre,117
+Córdoba,2021,12,diciembre,65
+Córdoba,2022,1,enero,209
+Córdoba,2022,2,febrero,106
+Córdoba,2022,3,marzo,85
+Córdoba,2022,4,abril,162
+Córdoba,2022,5,mayo,110
+Córdoba,2022,6,junio,227
+Córdoba,2022,7,julio,301
+Córdoba,2022,8,agosto,508
+Córdoba,2022,9,septiembre,1900
+Córdoba,2022,10,octubre,784
+Córdoba,2022,11,noviembre,1052
+Córdoba,2022,12,diciembre,206
+Córdoba,2023,1,enero,106
+Córdoba,2023,2,febrero,85
+Córdoba,2023,3,marzo,79
+Córdoba,2023,4,abril,113
+Córdoba,2023,5,mayo,139
+Córdoba,2023,6,junio,64
+Córdoba,2023,7,julio,172
+Córdoba,2023,8,agosto,524
+Córdoba,2023,9,septiembre,299
+Córdoba,2023,10,octubre,764
+Córdoba,2023,11,noviembre,264
+Córdoba,2023,12,diciembre,46
+Córdoba,2024,1,enero,84
+Córdoba,2024,2,febrero,66
+Córdoba,2024,3,marzo,39
+Córdoba,2024,4,abril,57
+Córdoba,2024,5,mayo,32
+Córdoba,2024,6,junio,48
+Córdoba,2024,7,julio,397
+Córdoba,2024,8,agosto,375
+Córdoba,2024,9,septiembre,4076
+Córdoba,2024,10,octubre,923
+Córdoba,2024,11,noviembre,237
+Córdoba,2024,12,diciembre,166
+Córdoba,2025,1,enero,154
+Córdoba,2025,2,febrero,210
+Córdoba,2025,3,marzo,49
+Córdoba,2025,4,abril,60
+Córdoba,2025,5,mayo,83
+Córdoba,2025,6,junio,105
+Córdoba,2025,7,julio,111
+Córdoba,2025,8,agosto,442
+Córdoba,2025,9,septiembre,220
+Córdoba,2025,10,octubre,821
+Córdoba,2025,11,noviembre,144
+Córdoba,2025,12,diciembre,140
+Córdoba,2026,1,enero,92
+Córdoba,2026,2,febrero,110
+Córdoba,2026,3,marzo,\N
+Córdoba,2026,4,abril,\N
+Córdoba,2026,5,mayo,\N
+Córdoba,2026,6,junio,\N
+Córdoba,2026,7,julio,\N
+Córdoba,2026,8,agosto,\N
+Córdoba,2026,9,septiembre,\N
+Córdoba,2026,10,octubre,\N
+Córdoba,2026,11,noviembre,\N
+Córdoba,2026,12,diciembre,\N
+Entre Ríos,2015,1,enero,43
+Entre Ríos,2015,2,febrero,132
+Entre Ríos,2015,3,marzo,204
+Entre Ríos,2015,4,abril,581
+Entre Ríos,2015,5,mayo,278
+Entre Ríos,2015,6,junio,604
+Entre Ríos,2015,7,julio,1269
+Entre Ríos,2015,8,agosto,290
+Entre Ríos,2015,9,septiembre,624
+Entre Ríos,2015,10,octubre,265
+Entre Ríos,2015,11,noviembre,111
+Entre Ríos,2015,12,diciembre,94
+Entre Ríos,2016,1,enero,187
+Entre Ríos,2016,2,febrero,127
+Entre Ríos,2016,3,marzo,143
+Entre Ríos,2016,4,abril,13
+Entre Ríos,2016,5,mayo,63
+Entre Ríos,2016,6,junio,216
+Entre Ríos,2016,7,julio,123
+Entre Ríos,2016,8,agosto,632
+Entre Ríos,2016,9,septiembre,443
+Entre Ríos,2016,10,octubre,199
+Entre Ríos,2016,11,noviembre,91
+Entre Ríos,2016,12,diciembre,126
+Entre Ríos,2017,1,enero,44
+Entre Ríos,2017,2,febrero,18
+Entre Ríos,2017,3,marzo,66
+Entre Ríos,2017,4,abril,137
+Entre Ríos,2017,5,mayo,52
+Entre Ríos,2017,6,junio,100
+Entre Ríos,2017,7,julio,290
+Entre Ríos,2017,8,agosto,180
+Entre Ríos,2017,9,septiembre,90
+Entre Ríos,2017,10,octubre,105
+Entre Ríos,2017,11,noviembre,236
+Entre Ríos,2017,12,diciembre,449
+Entre Ríos,2018,1,enero,782
+Entre Ríos,2018,2,febrero,1090
+Entre Ríos,2018,3,marzo,807
+Entre Ríos,2018,4,abril,204
+Entre Ríos,2018,5,mayo,76
+Entre Ríos,2018,6,junio,174
+Entre Ríos,2018,7,julio,148
+Entre Ríos,2018,8,agosto,1459
+Entre Ríos,2018,9,septiembre,1202
+Entre Ríos,2018,10,octubre,586
+Entre Ríos,2018,11,noviembre,156
+Entre Ríos,2018,12,diciembre,120
+Entre Ríos,2019,1,enero,7
+Entre Ríos,2019,2,febrero,56
+Entre Ríos,2019,3,marzo,139
+Entre Ríos,2019,4,abril,83
+Entre Ríos,2019,5,mayo,33
+Entre Ríos,2019,6,junio,42
+Entre Ríos,2019,7,julio,174
+Entre Ríos,2019,8,agosto,372
+Entre Ríos,2019,9,septiembre,735
+Entre Ríos,2019,10,octubre,4640
+Entre Ríos,2019,11,noviembre,83
+Entre Ríos,2019,12,diciembre,197
+Entre Ríos,2020,1,enero,140
+Entre Ríos,2020,2,febrero,602
+Entre Ríos,2020,3,marzo,690
+Entre Ríos,2020,4,abril,721
+Entre Ríos,2020,5,mayo,1257
+Entre Ríos,2020,6,junio,1387
+Entre Ríos,2020,7,julio,6582
+Entre Ríos,2020,8,agosto,15842
+Entre Ríos,2020,9,septiembre,5075
+Entre Ríos,2020,10,octubre,2926
+Entre Ríos,2020,11,noviembre,2094
+Entre Ríos,2020,12,diciembre,777
+Entre Ríos,2021,1,enero,1124
+Entre Ríos,2021,2,febrero,606
+Entre Ríos,2021,3,marzo,858
+Entre Ríos,2021,4,abril,375
+Entre Ríos,2021,5,mayo,834
+Entre Ríos,2021,6,junio,371
+Entre Ríos,2021,7,julio,1481
+Entre Ríos,2021,8,agosto,3709
+Entre Ríos,2021,9,septiembre,1167
+Entre Ríos,2021,10,octubre,1089
+Entre Ríos,2021,11,noviembre,657
+Entre Ríos,2021,12,diciembre,286
+Entre Ríos,2022,1,enero,1841
+Entre Ríos,2022,2,febrero,738
+Entre Ríos,2022,3,marzo,148
+Entre Ríos,2022,4,abril,260
+Entre Ríos,2022,5,mayo,372
+Entre Ríos,2022,6,junio,906
+Entre Ríos,2022,7,julio,1563
+Entre Ríos,2022,8,agosto,7524
+Entre Ríos,2022,9,septiembre,3753
+Entre Ríos,2022,10,octubre,1914
+Entre Ríos,2022,11,noviembre,947
+Entre Ríos,2022,12,diciembre,1790
+Entre Ríos,2023,1,enero,2589
+Entre Ríos,2023,2,febrero,2281
+Entre Ríos,2023,3,marzo,2676
+Entre Ríos,2023,4,abril,352
+Entre Ríos,2023,5,mayo,450
+Entre Ríos,2023,6,junio,246
+Entre Ríos,2023,7,julio,186
+Entre Ríos,2023,8,agosto,877
+Entre Ríos,2023,9,septiembre,558
+Entre Ríos,2023,10,octubre,376
+Entre Ríos,2023,11,noviembre,67
+Entre Ríos,2023,12,diciembre,73
+Entre Ríos,2024,1,enero,76
+Entre Ríos,2024,2,febrero,112
+Entre Ríos,2024,3,marzo,136
+Entre Ríos,2024,4,abril,35
+Entre Ríos,2024,5,mayo,105
+Entre Ríos,2024,6,junio,193
+Entre Ríos,2024,7,julio,573
+Entre Ríos,2024,8,agosto,643
+Entre Ríos,2024,9,septiembre,807
+Entre Ríos,2024,10,octubre,321
+Entre Ríos,2024,11,noviembre,109
+Entre Ríos,2024,12,diciembre,125
+Entre Ríos,2025,1,enero,456
+Entre Ríos,2025,2,febrero,520
+Entre Ríos,2025,3,marzo,215
+Entre Ríos,2025,4,abril,434
+Entre Ríos,2025,5,mayo,249
+Entre Ríos,2025,6,junio,220
+Entre Ríos,2025,7,julio,452
+Entre Ríos,2025,8,agosto,1148
+Entre Ríos,2025,9,septiembre,893
+Entre Ríos,2025,10,octubre,710
+Entre Ríos,2025,11,noviembre,115
+Entre Ríos,2025,12,diciembre,124
+Entre Ríos,2026,1,enero,443
+Entre Ríos,2026,2,febrero,537
+Entre Ríos,2026,3,marzo,\N
+Entre Ríos,2026,4,abril,\N
+Entre Ríos,2026,5,mayo,\N
+Entre Ríos,2026,6,junio,\N
+Entre Ríos,2026,7,julio,\N
+Entre Ríos,2026,8,agosto,\N
+Entre Ríos,2026,9,septiembre,\N
+Entre Ríos,2026,10,octubre,\N
+Entre Ríos,2026,11,noviembre,\N
+Entre Ríos,2026,12,diciembre,\N
+Formosa,2015,1,enero,247
+Formosa,2015,2,febrero,360
+Formosa,2015,3,marzo,1654
+Formosa,2015,4,abril,130
+Formosa,2015,5,mayo,44
+Formosa,2015,6,junio,138
+Formosa,2015,7,julio,550
+Formosa,2015,8,agosto,2024
+Formosa,2015,9,septiembre,8235
+Formosa,2015,10,octubre,3148
+Formosa,2015,11,noviembre,284
+Formosa,2015,12,diciembre,48
+Formosa,2016,1,enero,453
+Formosa,2016,2,febrero,44
+Formosa,2016,3,marzo,62
+Formosa,2016,4,abril,209
+Formosa,2016,5,mayo,168
+Formosa,2016,6,junio,663
+Formosa,2016,7,julio,2488
+Formosa,2016,8,agosto,7566
+Formosa,2016,9,septiembre,9558
+Formosa,2016,10,octubre,1165
+Formosa,2016,11,noviembre,602
+Formosa,2016,12,diciembre,135
+Formosa,2017,1,enero,856
+Formosa,2017,2,febrero,428
+Formosa,2017,3,marzo,180
+Formosa,2017,4,abril,99
+Formosa,2017,5,mayo,7
+Formosa,2017,6,junio,340
+Formosa,2017,7,julio,3865
+Formosa,2017,8,agosto,7437
+Formosa,2017,9,septiembre,4075
+Formosa,2017,10,octubre,2418
+Formosa,2017,11,noviembre,2075
+Formosa,2017,12,diciembre,1116
+Formosa,2018,1,enero,241
+Formosa,2018,2,febrero,295
+Formosa,2018,3,marzo,91
+Formosa,2018,4,abril,1390
+Formosa,2018,5,mayo,900
+Formosa,2018,6,junio,547
+Formosa,2018,7,julio,788
+Formosa,2018,8,agosto,10231
+Formosa,2018,9,septiembre,4946
+Formosa,2018,10,octubre,294
+Formosa,2018,11,noviembre,80
+Formosa,2018,12,diciembre,341
+Formosa,2019,1,enero,508
+Formosa,2019,2,febrero,1673
+Formosa,2019,3,marzo,1067
+Formosa,2019,4,abril,76
+Formosa,2019,5,mayo,16
+Formosa,2019,6,junio,251
+Formosa,2019,7,julio,900
+Formosa,2019,8,agosto,3690
+Formosa,2019,9,septiembre,6669
+Formosa,2019,10,octubre,267
+Formosa,2019,11,noviembre,1786
+Formosa,2019,12,diciembre,1553
+Formosa,2020,1,enero,1368
+Formosa,2020,2,febrero,2522
+Formosa,2020,3,marzo,8229
+Formosa,2020,4,abril,4440
+Formosa,2020,5,mayo,3343
+Formosa,2020,6,junio,2455
+Formosa,2020,7,julio,4496
+Formosa,2020,8,agosto,18177
+Formosa,2020,9,septiembre,12162
+Formosa,2020,10,octubre,17081
+Formosa,2020,11,noviembre,2995
+Formosa,2020,12,diciembre,328
+Formosa,2021,1,enero,110
+Formosa,2021,2,febrero,182
+Formosa,2021,3,marzo,465
+Formosa,2021,4,abril,63
+Formosa,2021,5,mayo,150
+Formosa,2021,6,junio,174
+Formosa,2021,7,julio,3638
+Formosa,2021,8,agosto,7727
+Formosa,2021,9,septiembre,3993
+Formosa,2021,10,octubre,1224
+Formosa,2021,11,noviembre,434
+Formosa,2021,12,diciembre,1373
+Formosa,2022,1,enero,20941
+Formosa,2022,2,febrero,4184
+Formosa,2022,3,marzo,1440
+Formosa,2022,4,abril,219
+Formosa,2022,5,mayo,92
+Formosa,2022,6,junio,159
+Formosa,2022,7,julio,777
+Formosa,2022,8,agosto,4042
+Formosa,2022,9,septiembre,4886
+Formosa,2022,10,octubre,1753
+Formosa,2022,11,noviembre,1266
+Formosa,2022,12,diciembre,1318
+Formosa,2023,1,enero,2004
+Formosa,2023,2,febrero,817
+Formosa,2023,3,marzo,356
+Formosa,2023,4,abril,253
+Formosa,2023,5,mayo,131
+Formosa,2023,6,junio,189
+Formosa,2023,7,julio,918
+Formosa,2023,8,agosto,5028
+Formosa,2023,9,septiembre,9169
+Formosa,2023,10,octubre,5335
+Formosa,2023,11,noviembre,3242
+Formosa,2023,12,diciembre,306
+Formosa,2024,1,enero,1182
+Formosa,2024,2,febrero,1882
+Formosa,2024,3,marzo,5795
+Formosa,2024,4,abril,299
+Formosa,2024,5,mayo,76
+Formosa,2024,6,junio,862
+Formosa,2024,7,julio,1153
+Formosa,2024,8,agosto,3217
+Formosa,2024,9,septiembre,5211
+Formosa,2024,10,octubre,2418
+Formosa,2024,11,noviembre,840
+Formosa,2024,12,diciembre,168
+Formosa,2025,1,enero,1709
+Formosa,2025,2,febrero,2079
+Formosa,2025,3,marzo,1871
+Formosa,2025,4,abril,274
+Formosa,2025,5,mayo,157
+Formosa,2025,6,junio,70
+Formosa,2025,7,julio,441
+Formosa,2025,8,agosto,1504
+Formosa,2025,9,septiembre,1662
+Formosa,2025,10,octubre,1649
+Formosa,2025,11,noviembre,663
+Formosa,2025,12,diciembre,360
+Formosa,2026,1,enero,403
+Formosa,2026,2,febrero,1678
+Formosa,2026,3,marzo,\N
+Formosa,2026,4,abril,\N
+Formosa,2026,5,mayo,\N
+Formosa,2026,6,junio,\N
+Formosa,2026,7,julio,\N
+Formosa,2026,8,agosto,\N
+Formosa,2026,9,septiembre,\N
+Formosa,2026,10,octubre,\N
+Formosa,2026,11,noviembre,\N
+Formosa,2026,12,diciembre,\N
+Jujuy,2015,1,enero,15
+Jujuy,2015,2,febrero,9
+Jujuy,2015,3,marzo,5
+Jujuy,2015,4,abril,4
+Jujuy,2015,5,mayo,11
+Jujuy,2015,6,junio,85
+Jujuy,2015,7,julio,137
+Jujuy,2015,8,agosto,183
+Jujuy,2015,9,septiembre,376
+Jujuy,2015,10,octubre,242
+Jujuy,2015,11,noviembre,60
+Jujuy,2015,12,diciembre,101
+Jujuy,2016,1,enero,9
+Jujuy,2016,2,febrero,10
+Jujuy,2016,3,marzo,20
+Jujuy,2016,4,abril,11
+Jujuy,2016,5,mayo,24
+Jujuy,2016,6,junio,67
+Jujuy,2016,7,julio,96
+Jujuy,2016,8,agosto,213
+Jujuy,2016,9,septiembre,227
+Jujuy,2016,10,octubre,242
+Jujuy,2016,11,noviembre,127
+Jujuy,2016,12,diciembre,77
+Jujuy,2017,1,enero,53
+Jujuy,2017,2,febrero,29
+Jujuy,2017,3,marzo,15
+Jujuy,2017,4,abril,10
+Jujuy,2017,5,mayo,12
+Jujuy,2017,6,junio,146
+Jujuy,2017,7,julio,153
+Jujuy,2017,8,agosto,266
+Jujuy,2017,9,septiembre,126
+Jujuy,2017,10,octubre,261
+Jujuy,2017,11,noviembre,195
+Jujuy,2017,12,diciembre,64
+Jujuy,2018,1,enero,10
+Jujuy,2018,2,febrero,20
+Jujuy,2018,3,marzo,5
+Jujuy,2018,4,abril,2
+Jujuy,2018,5,mayo,15
+Jujuy,2018,6,junio,97
+Jujuy,2018,7,julio,53
+Jujuy,2018,8,agosto,174
+Jujuy,2018,9,septiembre,200
+Jujuy,2018,10,octubre,128
+Jujuy,2018,11,noviembre,59
+Jujuy,2018,12,diciembre,39
+Jujuy,2019,1,enero,11
+Jujuy,2019,2,febrero,4
+Jujuy,2019,3,marzo,4
+Jujuy,2019,4,abril,6
+Jujuy,2019,5,mayo,8
+Jujuy,2019,6,junio,61
+Jujuy,2019,7,julio,116
+Jujuy,2019,8,agosto,171
+Jujuy,2019,9,septiembre,234
+Jujuy,2019,10,octubre,409
+Jujuy,2019,11,noviembre,156
+Jujuy,2019,12,diciembre,81
+Jujuy,2020,1,enero,19
+Jujuy,2020,2,febrero,4
+Jujuy,2020,3,marzo,9
+Jujuy,2020,4,abril,5
+Jujuy,2020,5,mayo,27
+Jujuy,2020,6,junio,87
+Jujuy,2020,7,julio,129
+Jujuy,2020,8,agosto,262
+Jujuy,2020,9,septiembre,419
+Jujuy,2020,10,octubre,1634
+Jujuy,2020,11,noviembre,1401
+Jujuy,2020,12,diciembre,29
+Jujuy,2021,1,enero,38
+Jujuy,2021,2,febrero,39
+Jujuy,2021,3,marzo,3
+Jujuy,2021,4,abril,2
+Jujuy,2021,5,mayo,16
+Jujuy,2021,6,junio,48
+Jujuy,2021,7,julio,125
+Jujuy,2021,8,agosto,164
+Jujuy,2021,9,septiembre,105
+Jujuy,2021,10,octubre,866
+Jujuy,2021,11,noviembre,145
+Jujuy,2021,12,diciembre,195
+Jujuy,2022,1,enero,40
+Jujuy,2022,2,febrero,14
+Jujuy,2022,3,marzo,27
+Jujuy,2022,4,abril,5
+Jujuy,2022,5,mayo,37
+Jujuy,2022,6,junio,125
+Jujuy,2022,7,julio,127
+Jujuy,2022,8,agosto,228
+Jujuy,2022,9,septiembre,851
+Jujuy,2022,10,octubre,136
+Jujuy,2022,11,noviembre,1637
+Jujuy,2022,12,diciembre,190
+Jujuy,2023,1,enero,46
+Jujuy,2023,2,febrero,20
+Jujuy,2023,3,marzo,22
+Jujuy,2023,4,abril,34
+Jujuy,2023,5,mayo,12
+Jujuy,2023,6,junio,76
+Jujuy,2023,7,julio,122
+Jujuy,2023,8,agosto,121
+Jujuy,2023,9,septiembre,196
+Jujuy,2023,10,octubre,78
+Jujuy,2023,11,noviembre,111
+Jujuy,2023,12,diciembre,79
+Jujuy,2024,1,enero,10
+Jujuy,2024,2,febrero,30
+Jujuy,2024,3,marzo,8
+Jujuy,2024,4,abril,5
+Jujuy,2024,5,mayo,4
+Jujuy,2024,6,junio,42
+Jujuy,2024,7,julio,153
+Jujuy,2024,8,agosto,249
+Jujuy,2024,9,septiembre,161
+Jujuy,2024,10,octubre,168
+Jujuy,2024,11,noviembre,124
+Jujuy,2024,12,diciembre,45
+Jujuy,2025,1,enero,43
+Jujuy,2025,2,febrero,54
+Jujuy,2025,3,marzo,7
+Jujuy,2025,4,abril,7
+Jujuy,2025,5,mayo,5
+Jujuy,2025,6,junio,31
+Jujuy,2025,7,julio,286
+Jujuy,2025,8,agosto,303
+Jujuy,2025,9,septiembre,122
+Jujuy,2025,10,octubre,321
+Jujuy,2025,11,noviembre,66
+Jujuy,2025,12,diciembre,29
+Jujuy,2026,1,enero,35
+Jujuy,2026,2,febrero,26
+Jujuy,2026,3,marzo,\N
+Jujuy,2026,4,abril,\N
+Jujuy,2026,5,mayo,\N
+Jujuy,2026,6,junio,\N
+Jujuy,2026,7,julio,\N
+Jujuy,2026,8,agosto,\N
+Jujuy,2026,9,septiembre,\N
+Jujuy,2026,10,octubre,\N
+Jujuy,2026,11,noviembre,\N
+Jujuy,2026,12,diciembre,\N
+La Pampa,2015,1,enero,4088
+La Pampa,2015,2,febrero,158
+La Pampa,2015,3,marzo,153
+La Pampa,2015,4,abril,60
+La Pampa,2015,5,mayo,32
+La Pampa,2015,6,junio,98
+La Pampa,2015,7,julio,201
+La Pampa,2015,8,agosto,344
+La Pampa,2015,9,septiembre,447
+La Pampa,2015,10,octubre,89
+La Pampa,2015,11,noviembre,81
+La Pampa,2015,12,diciembre,95
+La Pampa,2016,1,enero,810
+La Pampa,2016,2,febrero,23
+La Pampa,2016,3,marzo,202
+La Pampa,2016,4,abril,25
+La Pampa,2016,5,mayo,5
+La Pampa,2016,6,junio,39
+La Pampa,2016,7,julio,44
+La Pampa,2016,8,agosto,622
+La Pampa,2016,9,septiembre,473
+La Pampa,2016,10,octubre,43
+La Pampa,2016,11,noviembre,29
+La Pampa,2016,12,diciembre,6836
+La Pampa,2017,1,enero,19009
+La Pampa,2017,2,febrero,814
+La Pampa,2017,3,marzo,741
+La Pampa,2017,4,abril,57
+La Pampa,2017,5,mayo,18
+La Pampa,2017,6,junio,46
+La Pampa,2017,7,julio,63
+La Pampa,2017,8,agosto,690
+La Pampa,2017,9,septiembre,336
+La Pampa,2017,10,octubre,229
+La Pampa,2017,11,noviembre,465
+La Pampa,2017,12,diciembre,1512
+La Pampa,2018,1,enero,7739
+La Pampa,2018,2,febrero,2804
+La Pampa,2018,3,marzo,946
+La Pampa,2018,4,abril,208
+La Pampa,2018,5,mayo,42
+La Pampa,2018,6,junio,68
+La Pampa,2018,7,julio,127
+La Pampa,2018,8,agosto,826
+La Pampa,2018,9,septiembre,597
+La Pampa,2018,10,octubre,314
+La Pampa,2018,11,noviembre,28
+La Pampa,2018,12,diciembre,664
+La Pampa,2019,1,enero,1013
+La Pampa,2019,2,febrero,1266
+La Pampa,2019,3,marzo,326
+La Pampa,2019,4,abril,183
+La Pampa,2019,5,mayo,20
+La Pampa,2019,6,junio,30
+La Pampa,2019,7,julio,95
+La Pampa,2019,8,agosto,934
+La Pampa,2019,9,septiembre,606
+La Pampa,2019,10,octubre,215
+La Pampa,2019,11,noviembre,146
+La Pampa,2019,12,diciembre,1052
+La Pampa,2020,1,enero,19
+La Pampa,2020,2,febrero,104
+La Pampa,2020,3,marzo,87
+La Pampa,2020,4,abril,98
+La Pampa,2020,5,mayo,70
+La Pampa,2020,6,junio,41
+La Pampa,2020,7,julio,62
+La Pampa,2020,8,agosto,719
+La Pampa,2020,9,septiembre,369
+La Pampa,2020,10,octubre,78
+La Pampa,2020,11,noviembre,87
+La Pampa,2020,12,diciembre,699
+La Pampa,2021,1,enero,250
+La Pampa,2021,2,febrero,263
+La Pampa,2021,3,marzo,335
+La Pampa,2021,4,abril,51
+La Pampa,2021,5,mayo,23
+La Pampa,2021,6,junio,19
+La Pampa,2021,7,julio,110
+La Pampa,2021,8,agosto,386
+La Pampa,2021,9,septiembre,186
+La Pampa,2021,10,octubre,65
+La Pampa,2021,11,noviembre,69
+La Pampa,2021,12,diciembre,9
+La Pampa,2022,1,enero,304
+La Pampa,2022,2,febrero,171
+La Pampa,2022,3,marzo,189
+La Pampa,2022,4,abril,225
+La Pampa,2022,5,mayo,118
+La Pampa,2022,6,junio,124
+La Pampa,2022,7,julio,113
+La Pampa,2022,8,agosto,1266
+La Pampa,2022,9,septiembre,1064
+La Pampa,2022,10,octubre,169
+La Pampa,2022,11,noviembre,463
+La Pampa,2022,12,diciembre,1034
+La Pampa,2023,1,enero,417
+La Pampa,2023,2,febrero,532
+La Pampa,2023,3,marzo,287
+La Pampa,2023,4,abril,68
+La Pampa,2023,5,mayo,139
+La Pampa,2023,6,junio,58
+La Pampa,2023,7,julio,34
+La Pampa,2023,8,agosto,428
+La Pampa,2023,9,septiembre,234
+La Pampa,2023,10,octubre,258
+La Pampa,2023,11,noviembre,266
+La Pampa,2023,12,diciembre,290
+La Pampa,2024,1,enero,131
+La Pampa,2024,2,febrero,538
+La Pampa,2024,3,marzo,76
+La Pampa,2024,4,abril,45
+La Pampa,2024,5,mayo,11
+La Pampa,2024,6,junio,15
+La Pampa,2024,7,julio,131
+La Pampa,2024,8,agosto,427
+La Pampa,2024,9,septiembre,521
+La Pampa,2024,10,octubre,88
+La Pampa,2024,11,noviembre,30
+La Pampa,2024,12,diciembre,140
+La Pampa,2025,1,enero,231
+La Pampa,2025,2,febrero,210
+La Pampa,2025,3,marzo,14
+La Pampa,2025,4,abril,28
+La Pampa,2025,5,mayo,25
+La Pampa,2025,6,junio,26
+La Pampa,2025,7,julio,28
+La Pampa,2025,8,agosto,337
+La Pampa,2025,9,septiembre,375
+La Pampa,2025,10,octubre,81
+La Pampa,2025,11,noviembre,586
+La Pampa,2025,12,diciembre,1552
+La Pampa,2026,1,enero,257
+La Pampa,2026,2,febrero,104
+La Pampa,2026,3,marzo,\N
+La Pampa,2026,4,abril,\N
+La Pampa,2026,5,mayo,\N
+La Pampa,2026,6,junio,\N
+La Pampa,2026,7,julio,\N
+La Pampa,2026,8,agosto,\N
+La Pampa,2026,9,septiembre,\N
+La Pampa,2026,10,octubre,\N
+La Pampa,2026,11,noviembre,\N
+La Pampa,2026,12,diciembre,\N
+La Rioja,2015,1,enero,19
+La Rioja,2015,2,febrero,5
+La Rioja,2015,3,marzo,6
+La Rioja,2015,4,abril,10
+La Rioja,2015,5,mayo,17
+La Rioja,2015,6,junio,75
+La Rioja,2015,7,julio,36
+La Rioja,2015,8,agosto,119
+La Rioja,2015,9,septiembre,128
+La Rioja,2015,10,octubre,179
+La Rioja,2015,11,noviembre,21
+La Rioja,2015,12,diciembre,34
+La Rioja,2016,1,enero,11
+La Rioja,2016,2,febrero,1
+La Rioja,2016,3,marzo,26
+La Rioja,2016,4,abril,22
+La Rioja,2016,5,mayo,15
+La Rioja,2016,6,junio,65
+La Rioja,2016,7,julio,195
+La Rioja,2016,8,agosto,612
+La Rioja,2016,9,septiembre,112
+La Rioja,2016,10,octubre,119
+La Rioja,2016,11,noviembre,193
+La Rioja,2016,12,diciembre,58
+La Rioja,2017,1,enero,94
+La Rioja,2017,2,febrero,14
+La Rioja,2017,3,marzo,9
+La Rioja,2017,4,abril,18
+La Rioja,2017,5,mayo,27
+La Rioja,2017,6,junio,61
+La Rioja,2017,7,julio,64
+La Rioja,2017,8,agosto,318
+La Rioja,2017,9,septiembre,1874
+La Rioja,2017,10,octubre,2306
+La Rioja,2017,11,noviembre,1389
+La Rioja,2017,12,diciembre,66
+La Rioja,2018,1,enero,23
+La Rioja,2018,2,febrero,29
+La Rioja,2018,3,marzo,30
+La Rioja,2018,4,abril,26
+La Rioja,2018,5,mayo,74
+La Rioja,2018,6,junio,67
+La Rioja,2018,7,julio,42
+La Rioja,2018,8,agosto,151
+La Rioja,2018,9,septiembre,109
+La Rioja,2018,10,octubre,66
+La Rioja,2018,11,noviembre,41
+La Rioja,2018,12,diciembre,9
+La Rioja,2019,1,enero,18
+La Rioja,2019,2,febrero,7
+La Rioja,2019,3,marzo,12
+La Rioja,2019,4,abril,7
+La Rioja,2019,5,mayo,29
+La Rioja,2019,6,junio,86
+La Rioja,2019,7,julio,66
+La Rioja,2019,8,agosto,108
+La Rioja,2019,9,septiembre,72
+La Rioja,2019,10,octubre,271
+La Rioja,2019,11,noviembre,61
+La Rioja,2019,12,diciembre,76
+La Rioja,2020,1,enero,57
+La Rioja,2020,2,febrero,34
+La Rioja,2020,3,marzo,21
+La Rioja,2020,4,abril,18
+La Rioja,2020,5,mayo,19
+La Rioja,2020,6,junio,55
+La Rioja,2020,7,julio,121
+La Rioja,2020,8,agosto,359
+La Rioja,2020,9,septiembre,160
+La Rioja,2020,10,octubre,263
+La Rioja,2020,11,noviembre,177
+La Rioja,2020,12,diciembre,56
+La Rioja,2021,1,enero,6
+La Rioja,2021,2,febrero,7
+La Rioja,2021,3,marzo,10
+La Rioja,2021,4,abril,17
+La Rioja,2021,5,mayo,25
+La Rioja,2021,6,junio,47
+La Rioja,2021,7,julio,163
+La Rioja,2021,8,agosto,118
+La Rioja,2021,9,septiembre,172
+La Rioja,2021,10,octubre,1598
+La Rioja,2021,11,noviembre,317
+La Rioja,2021,12,diciembre,41
+La Rioja,2022,1,enero,119
+La Rioja,2022,2,febrero,17
+La Rioja,2022,3,marzo,33
+La Rioja,2022,4,abril,75
+La Rioja,2022,5,mayo,26
+La Rioja,2022,6,junio,49
+La Rioja,2022,7,julio,64
+La Rioja,2022,8,agosto,118
+La Rioja,2022,9,septiembre,724
+La Rioja,2022,10,octubre,402
+La Rioja,2022,11,noviembre,929
+La Rioja,2022,12,diciembre,52
+La Rioja,2023,1,enero,112
+La Rioja,2023,2,febrero,19
+La Rioja,2023,3,marzo,41
+La Rioja,2023,4,abril,36
+La Rioja,2023,5,mayo,50
+La Rioja,2023,6,junio,54
+La Rioja,2023,7,julio,67
+La Rioja,2023,8,agosto,110
+La Rioja,2023,9,septiembre,161
+La Rioja,2023,10,octubre,97
+La Rioja,2023,11,noviembre,608
+La Rioja,2023,12,diciembre,48
+La Rioja,2024,1,enero,39
+La Rioja,2024,2,febrero,25
+La Rioja,2024,3,marzo,19
+La Rioja,2024,4,abril,21
+La Rioja,2024,5,mayo,34
+La Rioja,2024,6,junio,43
+La Rioja,2024,7,julio,71
+La Rioja,2024,8,agosto,1670
+La Rioja,2024,9,septiembre,116
+La Rioja,2024,10,octubre,150
+La Rioja,2024,11,noviembre,42
+La Rioja,2024,12,diciembre,47
+La Rioja,2025,1,enero,52
+La Rioja,2025,2,febrero,19
+La Rioja,2025,3,marzo,8
+La Rioja,2025,4,abril,17
+La Rioja,2025,5,mayo,20
+La Rioja,2025,6,junio,19
+La Rioja,2025,7,julio,42
+La Rioja,2025,8,agosto,80
+La Rioja,2025,9,septiembre,74
+La Rioja,2025,10,octubre,80
+La Rioja,2025,11,noviembre,883
+La Rioja,2025,12,diciembre,34
+La Rioja,2026,1,enero,30
+La Rioja,2026,2,febrero,15
+La Rioja,2026,3,marzo,\N
+La Rioja,2026,4,abril,\N
+La Rioja,2026,5,mayo,\N
+La Rioja,2026,6,junio,\N
+La Rioja,2026,7,julio,\N
+La Rioja,2026,8,agosto,\N
+La Rioja,2026,9,septiembre,\N
+La Rioja,2026,10,octubre,\N
+La Rioja,2026,11,noviembre,\N
+La Rioja,2026,12,diciembre,\N
+Mendoza,2015,1,enero,292
+Mendoza,2015,2,febrero,103
+Mendoza,2015,3,marzo,85
+Mendoza,2015,4,abril,60
+Mendoza,2015,5,mayo,147
+Mendoza,2015,6,junio,315
+Mendoza,2015,7,julio,358
+Mendoza,2015,8,agosto,538
+Mendoza,2015,9,septiembre,614
+Mendoza,2015,10,octubre,127
+Mendoza,2015,11,noviembre,77
+Mendoza,2015,12,diciembre,103
+Mendoza,2016,1,enero,40
+Mendoza,2016,2,febrero,59
+Mendoza,2016,3,marzo,65
+Mendoza,2016,4,abril,43
+Mendoza,2016,5,mayo,9
+Mendoza,2016,6,junio,126
+Mendoza,2016,7,julio,351
+Mendoza,2016,8,agosto,680
+Mendoza,2016,9,septiembre,844
+Mendoza,2016,10,octubre,160
+Mendoza,2016,11,noviembre,287
+Mendoza,2016,12,diciembre,807
+Mendoza,2017,1,enero,1903
+Mendoza,2017,2,febrero,371
+Mendoza,2017,3,marzo,200
+Mendoza,2017,4,abril,90
+Mendoza,2017,5,mayo,83
+Mendoza,2017,6,junio,291
+Mendoza,2017,7,julio,493
+Mendoza,2017,8,agosto,940
+Mendoza,2017,9,septiembre,583
+Mendoza,2017,10,octubre,433
+Mendoza,2017,11,noviembre,545
+Mendoza,2017,12,diciembre,309
+Mendoza,2018,1,enero,4607
+Mendoza,2018,2,febrero,272
+Mendoza,2018,3,marzo,250
+Mendoza,2018,4,abril,164
+Mendoza,2018,5,mayo,113
+Mendoza,2018,6,junio,175
+Mendoza,2018,7,julio,294
+Mendoza,2018,8,agosto,998
+Mendoza,2018,9,septiembre,840
+Mendoza,2018,10,octubre,432
+Mendoza,2018,11,noviembre,185
+Mendoza,2018,12,diciembre,311
+Mendoza,2019,1,enero,250
+Mendoza,2019,2,febrero,545
+Mendoza,2019,3,marzo,127
+Mendoza,2019,4,abril,171
+Mendoza,2019,5,mayo,70
+Mendoza,2019,6,junio,169
+Mendoza,2019,7,julio,487
+Mendoza,2019,8,agosto,544
+Mendoza,2019,9,septiembre,512
+Mendoza,2019,10,octubre,486
+Mendoza,2019,11,noviembre,118
+Mendoza,2019,12,diciembre,240
+Mendoza,2020,1,enero,195
+Mendoza,2020,2,febrero,202
+Mendoza,2020,3,marzo,113
+Mendoza,2020,4,abril,76
+Mendoza,2020,5,mayo,161
+Mendoza,2020,6,junio,141
+Mendoza,2020,7,julio,123
+Mendoza,2020,8,agosto,555
+Mendoza,2020,9,septiembre,594
+Mendoza,2020,10,octubre,351
+Mendoza,2020,11,noviembre,150
+Mendoza,2020,12,diciembre,304
+Mendoza,2021,1,enero,102
+Mendoza,2021,2,febrero,32
+Mendoza,2021,3,marzo,39
+Mendoza,2021,4,abril,73
+Mendoza,2021,5,mayo,82
+Mendoza,2021,6,junio,71
+Mendoza,2021,7,julio,421
+Mendoza,2021,8,agosto,395
+Mendoza,2021,9,septiembre,591
+Mendoza,2021,10,octubre,278
+Mendoza,2021,11,noviembre,128
+Mendoza,2021,12,diciembre,9
+Mendoza,2022,1,enero,93
+Mendoza,2022,2,febrero,41
+Mendoza,2022,3,marzo,70
+Mendoza,2022,4,abril,103
+Mendoza,2022,5,mayo,151
+Mendoza,2022,6,junio,148
+Mendoza,2022,7,julio,240
+Mendoza,2022,8,agosto,583
+Mendoza,2022,9,septiembre,593
+Mendoza,2022,10,octubre,299
+Mendoza,2022,11,noviembre,192
+Mendoza,2022,12,diciembre,90
+Mendoza,2023,1,enero,654
+Mendoza,2023,2,febrero,283
+Mendoza,2023,3,marzo,97
+Mendoza,2023,4,abril,64
+Mendoza,2023,5,mayo,86
+Mendoza,2023,6,junio,142
+Mendoza,2023,7,julio,153
+Mendoza,2023,8,agosto,341
+Mendoza,2023,9,septiembre,270
+Mendoza,2023,10,octubre,344
+Mendoza,2023,11,noviembre,129
+Mendoza,2023,12,diciembre,132
+Mendoza,2024,1,enero,43
+Mendoza,2024,2,febrero,47
+Mendoza,2024,3,marzo,63
+Mendoza,2024,4,abril,103
+Mendoza,2024,5,mayo,75
+Mendoza,2024,6,junio,87
+Mendoza,2024,7,julio,472
+Mendoza,2024,8,agosto,235
+Mendoza,2024,9,septiembre,281
+Mendoza,2024,10,octubre,159
+Mendoza,2024,11,noviembre,105
+Mendoza,2024,12,diciembre,147
+Mendoza,2025,1,enero,304
+Mendoza,2025,2,febrero,99
+Mendoza,2025,3,marzo,128
+Mendoza,2025,4,abril,110
+Mendoza,2025,5,mayo,158
+Mendoza,2025,6,junio,180
+Mendoza,2025,7,julio,188
+Mendoza,2025,8,agosto,476
+Mendoza,2025,9,septiembre,377
+Mendoza,2025,10,octubre,291
+Mendoza,2025,11,noviembre,354
+Mendoza,2025,12,diciembre,343
+Mendoza,2026,1,enero,174
+Mendoza,2026,2,febrero,140
+Mendoza,2026,3,marzo,\N
+Mendoza,2026,4,abril,\N
+Mendoza,2026,5,mayo,\N
+Mendoza,2026,6,junio,\N
+Mendoza,2026,7,julio,\N
+Mendoza,2026,8,agosto,\N
+Mendoza,2026,9,septiembre,\N
+Mendoza,2026,10,octubre,\N
+Mendoza,2026,11,noviembre,\N
+Mendoza,2026,12,diciembre,\N
+Misiones,2015,1,enero,86
+Misiones,2015,2,febrero,172
+Misiones,2015,3,marzo,502
+Misiones,2015,4,abril,259
+Misiones,2015,5,mayo,142
+Misiones,2015,6,junio,360
+Misiones,2015,7,julio,102
+Misiones,2015,8,agosto,1122
+Misiones,2015,9,septiembre,473
+Misiones,2015,10,octubre,153
+Misiones,2015,11,noviembre,30
+Misiones,2015,12,diciembre,46
+Misiones,2016,1,enero,230
+Misiones,2016,2,febrero,46
+Misiones,2016,3,marzo,207
+Misiones,2016,4,abril,223
+Misiones,2016,5,mayo,93
+Misiones,2016,6,junio,374
+Misiones,2016,7,julio,939
+Misiones,2016,8,agosto,1698
+Misiones,2016,9,septiembre,1141
+Misiones,2016,10,octubre,217
+Misiones,2016,11,noviembre,294
+Misiones,2016,12,diciembre,170
+Misiones,2017,1,enero,99
+Misiones,2017,2,febrero,109
+Misiones,2017,3,marzo,140
+Misiones,2017,4,abril,97
+Misiones,2017,5,mayo,16
+Misiones,2017,6,junio,244
+Misiones,2017,7,julio,1961
+Misiones,2017,8,agosto,1358
+Misiones,2017,9,septiembre,853
+Misiones,2017,10,octubre,117
+Misiones,2017,11,noviembre,308
+Misiones,2017,12,diciembre,167
+Misiones,2018,1,enero,52
+Misiones,2018,2,febrero,265
+Misiones,2018,3,marzo,201
+Misiones,2018,4,abril,561
+Misiones,2018,5,mayo,411
+Misiones,2018,6,junio,161
+Misiones,2018,7,julio,838
+Misiones,2018,8,agosto,1685
+Misiones,2018,9,septiembre,806
+Misiones,2018,10,octubre,126
+Misiones,2018,11,noviembre,99
+Misiones,2018,12,diciembre,218
+Misiones,2019,1,enero,118
+Misiones,2019,2,febrero,208
+Misiones,2019,3,marzo,308
+Misiones,2019,4,abril,191
+Misiones,2019,5,mayo,26
+Misiones,2019,6,junio,262
+Misiones,2019,7,julio,322
+Misiones,2019,8,agosto,2398
+Misiones,2019,9,septiembre,908
+Misiones,2019,10,octubre,479
+Misiones,2019,11,noviembre,189
+Misiones,2019,12,diciembre,143
+Misiones,2020,1,enero,69
+Misiones,2020,2,febrero,177
+Misiones,2020,3,marzo,422
+Misiones,2020,4,abril,590
+Misiones,2020,5,mayo,253
+Misiones,2020,6,junio,477
+Misiones,2020,7,julio,415
+Misiones,2020,8,agosto,2294
+Misiones,2020,9,septiembre,976
+Misiones,2020,10,octubre,410
+Misiones,2020,11,noviembre,1142
+Misiones,2020,12,diciembre,229
+Misiones,2021,1,enero,83
+Misiones,2021,2,febrero,321
+Misiones,2021,3,marzo,321
+Misiones,2021,4,abril,472
+Misiones,2021,5,mayo,431
+Misiones,2021,6,junio,136
+Misiones,2021,7,julio,1116
+Misiones,2021,8,agosto,1470
+Misiones,2021,9,septiembre,741
+Misiones,2021,10,octubre,253
+Misiones,2021,11,noviembre,226
+Misiones,2021,12,diciembre,232
+Misiones,2022,1,enero,706
+Misiones,2022,2,febrero,951
+Misiones,2022,3,marzo,228
+Misiones,2022,4,abril,205
+Misiones,2022,5,mayo,205
+Misiones,2022,6,junio,86
+Misiones,2022,7,julio,729
+Misiones,2022,8,agosto,1054
+Misiones,2022,9,septiembre,506
+Misiones,2022,10,octubre,251
+Misiones,2022,11,noviembre,386
+Misiones,2022,12,diciembre,167
+Misiones,2023,1,enero,166
+Misiones,2023,2,febrero,156
+Misiones,2023,3,marzo,237
+Misiones,2023,4,abril,253
+Misiones,2023,5,mayo,429
+Misiones,2023,6,junio,419
+Misiones,2023,7,julio,570
+Misiones,2023,8,agosto,1227
+Misiones,2023,9,septiembre,230
+Misiones,2023,10,octubre,68
+Misiones,2023,11,noviembre,59
+Misiones,2023,12,diciembre,60
+Misiones,2024,1,enero,134
+Misiones,2024,2,febrero,145
+Misiones,2024,3,marzo,255
+Misiones,2024,4,abril,194
+Misiones,2024,5,mayo,31
+Misiones,2024,6,junio,725
+Misiones,2024,7,julio,667
+Misiones,2024,8,agosto,1441
+Misiones,2024,9,septiembre,632
+Misiones,2024,10,octubre,249
+Misiones,2024,11,noviembre,128
+Misiones,2024,12,diciembre,151
+Misiones,2025,1,enero,174
+Misiones,2025,2,febrero,111
+Misiones,2025,3,marzo,243
+Misiones,2025,4,abril,177
+Misiones,2025,5,mayo,267
+Misiones,2025,6,junio,17
+Misiones,2025,7,julio,781
+Misiones,2025,8,agosto,1267
+Misiones,2025,9,septiembre,491
+Misiones,2025,10,octubre,136
+Misiones,2025,11,noviembre,142
+Misiones,2025,12,diciembre,120
+Misiones,2026,1,enero,175
+Misiones,2026,2,febrero,147
+Misiones,2026,3,marzo,\N
+Misiones,2026,4,abril,\N
+Misiones,2026,5,mayo,\N
+Misiones,2026,6,junio,\N
+Misiones,2026,7,julio,\N
+Misiones,2026,8,agosto,\N
+Misiones,2026,9,septiembre,\N
+Misiones,2026,10,octubre,\N
+Misiones,2026,11,noviembre,\N
+Misiones,2026,12,diciembre,\N
+Neuquén,2015,1,enero,561
+Neuquén,2015,2,febrero,186
+Neuquén,2015,3,marzo,559
+Neuquén,2015,4,abril,287
+Neuquén,2015,5,mayo,152
+Neuquén,2015,6,junio,130
+Neuquén,2015,7,julio,115
+Neuquén,2015,8,agosto,141
+Neuquén,2015,9,septiembre,125
+Neuquén,2015,10,octubre,74
+Neuquén,2015,11,noviembre,130
+Neuquén,2015,12,diciembre,110
+Neuquén,2016,1,enero,191
+Neuquén,2016,2,febrero,1192
+Neuquén,2016,3,marzo,173
+Neuquén,2016,4,abril,160
+Neuquén,2016,5,mayo,51
+Neuquén,2016,6,junio,93
+Neuquén,2016,7,julio,70
+Neuquén,2016,8,agosto,135
+Neuquén,2016,9,septiembre,179
+Neuquén,2016,10,octubre,156
+Neuquén,2016,11,noviembre,237
+Neuquén,2016,12,diciembre,343
+Neuquén,2017,1,enero,429
+Neuquén,2017,2,febrero,286
+Neuquén,2017,3,marzo,266
+Neuquén,2017,4,abril,208
+Neuquén,2017,5,mayo,121
+Neuquén,2017,6,junio,85
+Neuquén,2017,7,julio,131
+Neuquén,2017,8,agosto,197
+Neuquén,2017,9,septiembre,198
+Neuquén,2017,10,octubre,98
+Neuquén,2017,11,noviembre,176
+Neuquén,2017,12,diciembre,196
+Neuquén,2018,1,enero,319
+Neuquén,2018,2,febrero,204
+Neuquén,2018,3,marzo,287
+Neuquén,2018,4,abril,184
+Neuquén,2018,5,mayo,128
+Neuquén,2018,6,junio,153
+Neuquén,2018,7,julio,176
+Neuquén,2018,8,agosto,491
+Neuquén,2018,9,septiembre,366
+Neuquén,2018,10,octubre,314
+Neuquén,2018,11,noviembre,259
+Neuquén,2018,12,diciembre,288
+Neuquén,2019,1,enero,343
+Neuquén,2019,2,febrero,353
+Neuquén,2019,3,marzo,67
+Neuquén,2019,4,abril,539
+Neuquén,2019,5,mayo,65
+Neuquén,2019,6,junio,16
+Neuquén,2019,7,julio,34
+Neuquén,2019,8,agosto,91
+Neuquén,2019,9,septiembre,769
+Neuquén,2019,10,octubre,479
+Neuquén,2019,11,noviembre,560
+Neuquén,2019,12,diciembre,956
+Neuquén,2020,1,enero,862
+Neuquén,2020,2,febrero,704
+Neuquén,2020,3,marzo,757
+Neuquén,2020,4,abril,918
+Neuquén,2020,5,mayo,248
+Neuquén,2020,6,junio,232
+Neuquén,2020,7,julio,116
+Neuquén,2020,8,agosto,511
+Neuquén,2020,9,septiembre,259
+Neuquén,2020,10,octubre,614
+Neuquén,2020,11,noviembre,441
+Neuquén,2020,12,diciembre,692
+Neuquén,2021,1,enero,325
+Neuquén,2021,2,febrero,455
+Neuquén,2021,3,marzo,393
+Neuquén,2021,4,abril,432
+Neuquén,2021,5,mayo,296
+Neuquén,2021,6,junio,217
+Neuquén,2021,7,julio,421
+Neuquén,2021,8,agosto,334
+Neuquén,2021,9,septiembre,570
+Neuquén,2021,10,octubre,799
+Neuquén,2021,11,noviembre,566
+Neuquén,2021,12,diciembre,381
+Neuquén,2022,1,enero,538
+Neuquén,2022,2,febrero,511
+Neuquén,2022,3,marzo,711
+Neuquén,2022,4,abril,565
+Neuquén,2022,5,mayo,532
+Neuquén,2022,6,junio,266
+Neuquén,2022,7,julio,316
+Neuquén,2022,8,agosto,424
+Neuquén,2022,9,septiembre,480
+Neuquén,2022,10,octubre,375
+Neuquén,2022,11,noviembre,447
+Neuquén,2022,12,diciembre,552
+Neuquén,2023,1,enero,537
+Neuquén,2023,2,febrero,531
+Neuquén,2023,3,marzo,465
+Neuquén,2023,4,abril,299
+Neuquén,2023,5,mayo,406
+Neuquén,2023,6,junio,225
+Neuquén,2023,7,julio,222
+Neuquén,2023,8,agosto,323
+Neuquén,2023,9,septiembre,303
+Neuquén,2023,10,octubre,450
+Neuquén,2023,11,noviembre,465
+Neuquén,2023,12,diciembre,708
+Neuquén,2024,1,enero,590
+Neuquén,2024,2,febrero,528
+Neuquén,2024,3,marzo,720
+Neuquén,2024,4,abril,379
+Neuquén,2024,5,mayo,348
+Neuquén,2024,6,junio,241
+Neuquén,2024,7,julio,607
+Neuquén,2024,8,agosto,442
+Neuquén,2024,9,septiembre,464
+Neuquén,2024,10,octubre,660
+Neuquén,2024,11,noviembre,406
+Neuquén,2024,12,diciembre,689
+Neuquén,2025,1,enero,687
+Neuquén,2025,2,febrero,3765
+Neuquén,2025,3,marzo,390
+Neuquén,2025,4,abril,283
+Neuquén,2025,5,mayo,337
+Neuquén,2025,6,junio,276
+Neuquén,2025,7,julio,277
+Neuquén,2025,8,agosto,309
+Neuquén,2025,9,septiembre,449
+Neuquén,2025,10,octubre,543
+Neuquén,2025,11,noviembre,648
+Neuquén,2025,12,diciembre,636
+Neuquén,2026,1,enero,615
+Neuquén,2026,2,febrero,565
+Neuquén,2026,3,marzo,\N
+Neuquén,2026,4,abril,\N
+Neuquén,2026,5,mayo,\N
+Neuquén,2026,6,junio,\N
+Neuquén,2026,7,julio,\N
+Neuquén,2026,8,agosto,\N
+Neuquén,2026,9,septiembre,\N
+Neuquén,2026,10,octubre,\N
+Neuquén,2026,11,noviembre,\N
+Neuquén,2026,12,diciembre,\N
+Río Negro,2015,1,enero,1331
+Río Negro,2015,2,febrero,122
+Río Negro,2015,3,marzo,82
+Río Negro,2015,4,abril,33
+Río Negro,2015,5,mayo,45
+Río Negro,2015,6,junio,116
+Río Negro,2015,7,julio,273
+Río Negro,2015,8,agosto,379
+Río Negro,2015,9,septiembre,647
+Río Negro,2015,10,octubre,208
+Río Negro,2015,11,noviembre,258
+Río Negro,2015,12,diciembre,1402
+Río Negro,2016,1,enero,280
+Río Negro,2016,2,febrero,162
+Río Negro,2016,3,marzo,250
+Río Negro,2016,4,abril,233
+Río Negro,2016,5,mayo,4
+Río Negro,2016,6,junio,38
+Río Negro,2016,7,julio,72
+Río Negro,2016,8,agosto,346
+Río Negro,2016,9,septiembre,265
+Río Negro,2016,10,octubre,36
+Río Negro,2016,11,noviembre,180
+Río Negro,2016,12,diciembre,14131
+Río Negro,2017,1,enero,2936
+Río Negro,2017,2,febrero,3505
+Río Negro,2017,3,marzo,574
+Río Negro,2017,4,abril,43
+Río Negro,2017,5,mayo,26
+Río Negro,2017,6,junio,55
+Río Negro,2017,7,julio,87
+Río Negro,2017,8,agosto,381
+Río Negro,2017,9,septiembre,310
+Río Negro,2017,10,octubre,156
+Río Negro,2017,11,noviembre,166
+Río Negro,2017,12,diciembre,1292
+Río Negro,2018,1,enero,1290
+Río Negro,2018,2,febrero,736
+Río Negro,2018,3,marzo,445
+Río Negro,2018,4,abril,186
+Río Negro,2018,5,mayo,31
+Río Negro,2018,6,junio,46
+Río Negro,2018,7,julio,46
+Río Negro,2018,8,agosto,221
+Río Negro,2018,9,septiembre,266
+Río Negro,2018,10,octubre,111
+Río Negro,2018,11,noviembre,81
+Río Negro,2018,12,diciembre,189
+Río Negro,2019,1,enero,612
+Río Negro,2019,2,febrero,1279
+Río Negro,2019,3,marzo,845
+Río Negro,2019,4,abril,307
+Río Negro,2019,5,mayo,50
+Río Negro,2019,6,junio,36
+Río Negro,2019,7,julio,189
+Río Negro,2019,8,agosto,263
+Río Negro,2019,9,septiembre,384
+Río Negro,2019,10,octubre,146
+Río Negro,2019,11,noviembre,163
+Río Negro,2019,12,diciembre,392
+Río Negro,2020,1,enero,979
+Río Negro,2020,2,febrero,625
+Río Negro,2020,3,marzo,360
+Río Negro,2020,4,abril,246
+Río Negro,2020,5,mayo,162
+Río Negro,2020,6,junio,108
+Río Negro,2020,7,julio,48
+Río Negro,2020,8,agosto,320
+Río Negro,2020,9,septiembre,345
+Río Negro,2020,10,octubre,214
+Río Negro,2020,11,noviembre,91
+Río Negro,2020,12,diciembre,395
+Río Negro,2021,1,enero,481
+Río Negro,2021,2,febrero,295
+Río Negro,2021,3,marzo,537
+Río Negro,2021,4,abril,78
+Río Negro,2021,5,mayo,41
+Río Negro,2021,6,junio,49
+Río Negro,2021,7,julio,193
+Río Negro,2021,8,agosto,373
+Río Negro,2021,9,septiembre,297
+Río Negro,2021,10,octubre,180
+Río Negro,2021,11,noviembre,104
+Río Negro,2021,12,diciembre,84
+Río Negro,2022,1,enero,531
+Río Negro,2022,2,febrero,152
+Río Negro,2022,3,marzo,64
+Río Negro,2022,4,abril,46
+Río Negro,2022,5,mayo,83
+Río Negro,2022,6,junio,94
+Río Negro,2022,7,julio,102
+Río Negro,2022,8,agosto,291
+Río Negro,2022,9,septiembre,360
+Río Negro,2022,10,octubre,150
+Río Negro,2022,11,noviembre,70
+Río Negro,2022,12,diciembre,395
+Río Negro,2023,1,enero,655
+Río Negro,2023,2,febrero,177
+Río Negro,2023,3,marzo,450
+Río Negro,2023,4,abril,198
+Río Negro,2023,5,mayo,167
+Río Negro,2023,6,junio,117
+Río Negro,2023,7,julio,59
+Río Negro,2023,8,agosto,336
+Río Negro,2023,9,septiembre,166
+Río Negro,2023,10,octubre,199
+Río Negro,2023,11,noviembre,103
+Río Negro,2023,12,diciembre,242
+Río Negro,2024,1,enero,98
+Río Negro,2024,2,febrero,114
+Río Negro,2024,3,marzo,108
+Río Negro,2024,4,abril,35
+Río Negro,2024,5,mayo,52
+Río Negro,2024,6,junio,31
+Río Negro,2024,7,julio,209
+Río Negro,2024,8,agosto,213
+Río Negro,2024,9,septiembre,269
+Río Negro,2024,10,octubre,119
+Río Negro,2024,11,noviembre,80
+Río Negro,2024,12,diciembre,318
+Río Negro,2025,1,enero,1440
+Río Negro,2025,2,febrero,1129
+Río Negro,2025,3,marzo,45
+Río Negro,2025,4,abril,40
+Río Negro,2025,5,mayo,102
+Río Negro,2025,6,junio,147
+Río Negro,2025,7,julio,88
+Río Negro,2025,8,agosto,324
+Río Negro,2025,9,septiembre,238
+Río Negro,2025,10,octubre,120
+Río Negro,2025,11,noviembre,65
+Río Negro,2025,12,diciembre,181
+Río Negro,2026,1,enero,107
+Río Negro,2026,2,febrero,90
+Río Negro,2026,3,marzo,\N
+Río Negro,2026,4,abril,\N
+Río Negro,2026,5,mayo,\N
+Río Negro,2026,6,junio,\N
+Río Negro,2026,7,julio,\N
+Río Negro,2026,8,agosto,\N
+Río Negro,2026,9,septiembre,\N
+Río Negro,2026,10,octubre,\N
+Río Negro,2026,11,noviembre,\N
+Río Negro,2026,12,diciembre,\N
+Salta,2015,1,enero,323
+Salta,2015,2,febrero,91
+Salta,2015,3,marzo,55
+Salta,2015,4,abril,220
+Salta,2015,5,mayo,53
+Salta,2015,6,junio,151
+Salta,2015,7,julio,364
+Salta,2015,8,agosto,1788
+Salta,2015,9,septiembre,3212
+Salta,2015,10,octubre,2789
+Salta,2015,11,noviembre,662
+Salta,2015,12,diciembre,444
+Salta,2016,1,enero,414
+Salta,2016,2,febrero,61
+Salta,2016,3,marzo,58
+Salta,2016,4,abril,103
+Salta,2016,5,mayo,120
+Salta,2016,6,junio,149
+Salta,2016,7,julio,593
+Salta,2016,8,agosto,2970
+Salta,2016,9,septiembre,5194
+Salta,2016,10,octubre,1115
+Salta,2016,11,noviembre,1491
+Salta,2016,12,diciembre,388
+Salta,2017,1,enero,518
+Salta,2017,2,febrero,171
+Salta,2017,3,marzo,18
+Salta,2017,4,abril,13
+Salta,2017,5,mayo,30
+Salta,2017,6,junio,207
+Salta,2017,7,julio,449
+Salta,2017,8,agosto,1645
+Salta,2017,9,septiembre,2901
+Salta,2017,10,octubre,2048
+Salta,2017,11,noviembre,2302
+Salta,2017,12,diciembre,551
+Salta,2018,1,enero,202
+Salta,2018,2,febrero,74
+Salta,2018,3,marzo,57
+Salta,2018,4,abril,138
+Salta,2018,5,mayo,168
+Salta,2018,6,junio,239
+Salta,2018,7,julio,236
+Salta,2018,8,agosto,2244
+Salta,2018,9,septiembre,3021
+Salta,2018,10,octubre,905
+Salta,2018,11,noviembre,299
+Salta,2018,12,diciembre,198
+Salta,2019,1,enero,94
+Salta,2019,2,febrero,24
+Salta,2019,3,marzo,28
+Salta,2019,4,abril,22
+Salta,2019,5,mayo,21
+Salta,2019,6,junio,111
+Salta,2019,7,julio,375
+Salta,2019,8,agosto,1806
+Salta,2019,9,septiembre,3712
+Salta,2019,10,octubre,2481
+Salta,2019,11,noviembre,1167
+Salta,2019,12,diciembre,522
+Salta,2020,1,enero,376
+Salta,2020,2,febrero,225
+Salta,2020,3,marzo,81
+Salta,2020,4,abril,79
+Salta,2020,5,mayo,105
+Salta,2020,6,junio,306
+Salta,2020,7,julio,984
+Salta,2020,8,agosto,2186
+Salta,2020,9,septiembre,4045
+Salta,2020,10,octubre,5980
+Salta,2020,11,noviembre,2525
+Salta,2020,12,diciembre,649
+Salta,2021,1,enero,113
+Salta,2021,2,febrero,71
+Salta,2021,3,marzo,88
+Salta,2021,4,abril,68
+Salta,2021,5,mayo,168
+Salta,2021,6,junio,195
+Salta,2021,7,julio,662
+Salta,2021,8,agosto,1526
+Salta,2021,9,septiembre,1350
+Salta,2021,10,octubre,3357
+Salta,2021,11,noviembre,694
+Salta,2021,12,diciembre,205
+Salta,2022,1,enero,884
+Salta,2022,2,febrero,53
+Salta,2022,3,marzo,46
+Salta,2022,4,abril,38
+Salta,2022,5,mayo,128
+Salta,2022,6,junio,227
+Salta,2022,7,julio,476
+Salta,2022,8,agosto,1569
+Salta,2022,9,septiembre,6107
+Salta,2022,10,octubre,6238
+Salta,2022,11,noviembre,21958
+Salta,2022,12,diciembre,1564
+Salta,2023,1,enero,268
+Salta,2023,2,febrero,221
+Salta,2023,3,marzo,70
+Salta,2023,4,abril,48
+Salta,2023,5,mayo,37
+Salta,2023,6,junio,64
+Salta,2023,7,julio,282
+Salta,2023,8,agosto,1016
+Salta,2023,9,septiembre,1330
+Salta,2023,10,octubre,1954
+Salta,2023,11,noviembre,1041
+Salta,2023,12,diciembre,258
+Salta,2024,1,enero,202
+Salta,2024,2,febrero,182
+Salta,2024,3,marzo,139
+Salta,2024,4,abril,36
+Salta,2024,5,mayo,31
+Salta,2024,6,junio,118
+Salta,2024,7,julio,600
+Salta,2024,8,agosto,1154
+Salta,2024,9,septiembre,1372
+Salta,2024,10,octubre,1360
+Salta,2024,11,noviembre,238
+Salta,2024,12,diciembre,209
+Salta,2025,1,enero,106
+Salta,2025,2,febrero,234
+Salta,2025,3,marzo,45
+Salta,2025,4,abril,46
+Salta,2025,5,mayo,50
+Salta,2025,6,junio,104
+Salta,2025,7,julio,269
+Salta,2025,8,agosto,945
+Salta,2025,9,septiembre,2542
+Salta,2025,10,octubre,3197
+Salta,2025,11,noviembre,1388
+Salta,2025,12,diciembre,315
+Salta,2026,1,enero,89
+Salta,2026,2,febrero,108
+Salta,2026,3,marzo,\N
+Salta,2026,4,abril,\N
+Salta,2026,5,mayo,\N
+Salta,2026,6,junio,\N
+Salta,2026,7,julio,\N
+Salta,2026,8,agosto,\N
+Salta,2026,9,septiembre,\N
+Salta,2026,10,octubre,\N
+Salta,2026,11,noviembre,\N
+Salta,2026,12,diciembre,\N
+San Juan,2015,1,enero,20
+San Juan,2015,2,febrero,20
+San Juan,2015,3,marzo,12
+San Juan,2015,4,abril,16
+San Juan,2015,5,mayo,52
+San Juan,2015,6,junio,76
+San Juan,2015,7,julio,125
+San Juan,2015,8,agosto,206
+San Juan,2015,9,septiembre,219
+San Juan,2015,10,octubre,63
+San Juan,2015,11,noviembre,26
+San Juan,2015,12,diciembre,45
+San Juan,2016,1,enero,61
+San Juan,2016,2,febrero,36
+San Juan,2016,3,marzo,18
+San Juan,2016,4,abril,12
+San Juan,2016,5,mayo,11
+San Juan,2016,6,junio,29
+San Juan,2016,7,julio,91
+San Juan,2016,8,agosto,388
+San Juan,2016,9,septiembre,272
+San Juan,2016,10,octubre,38
+San Juan,2016,11,noviembre,87
+San Juan,2016,12,diciembre,16
+San Juan,2017,1,enero,266
+San Juan,2017,2,febrero,24
+San Juan,2017,3,marzo,32
+San Juan,2017,4,abril,16
+San Juan,2017,5,mayo,33
+San Juan,2017,6,junio,121
+San Juan,2017,7,julio,138
+San Juan,2017,8,agosto,205
+San Juan,2017,9,septiembre,207
+San Juan,2017,10,octubre,233
+San Juan,2017,11,noviembre,839
+San Juan,2017,12,diciembre,11
+San Juan,2018,1,enero,29
+San Juan,2018,2,febrero,27
+San Juan,2018,3,marzo,66
+San Juan,2018,4,abril,35
+San Juan,2018,5,mayo,51
+San Juan,2018,6,junio,116
+San Juan,2018,7,julio,179
+San Juan,2018,8,agosto,279
+San Juan,2018,9,septiembre,515
+San Juan,2018,10,octubre,616
+San Juan,2018,11,noviembre,102
+San Juan,2018,12,diciembre,30
+San Juan,2019,1,enero,50
+San Juan,2019,2,febrero,13
+San Juan,2019,3,marzo,21
+San Juan,2019,4,abril,40
+San Juan,2019,5,mayo,44
+San Juan,2019,6,junio,69
+San Juan,2019,7,julio,173
+San Juan,2019,8,agosto,235
+San Juan,2019,9,septiembre,315
+San Juan,2019,10,octubre,71
+San Juan,2019,11,noviembre,61
+San Juan,2019,12,diciembre,111
+San Juan,2020,1,enero,55
+San Juan,2020,2,febrero,37
+San Juan,2020,3,marzo,27
+San Juan,2020,4,abril,51
+San Juan,2020,5,mayo,83
+San Juan,2020,6,junio,66
+San Juan,2020,7,julio,95
+San Juan,2020,8,agosto,418
+San Juan,2020,9,septiembre,219
+San Juan,2020,10,octubre,176
+San Juan,2020,11,noviembre,228
+San Juan,2020,12,diciembre,117
+San Juan,2021,1,enero,67
+San Juan,2021,2,febrero,26
+San Juan,2021,3,marzo,28
+San Juan,2021,4,abril,24
+San Juan,2021,5,mayo,44
+San Juan,2021,6,junio,50
+San Juan,2021,7,julio,136
+San Juan,2021,8,agosto,410
+San Juan,2021,9,septiembre,188
+San Juan,2021,10,octubre,123
+San Juan,2021,11,noviembre,116
+San Juan,2021,12,diciembre,26
+San Juan,2022,1,enero,55
+San Juan,2022,2,febrero,11
+San Juan,2022,3,marzo,31
+San Juan,2022,4,abril,84
+San Juan,2022,5,mayo,48
+San Juan,2022,6,junio,51
+San Juan,2022,7,julio,152
+San Juan,2022,8,agosto,151
+San Juan,2022,9,septiembre,568
+San Juan,2022,10,octubre,206
+San Juan,2022,11,noviembre,102
+San Juan,2022,12,diciembre,59
+San Juan,2023,1,enero,44
+San Juan,2023,2,febrero,28
+San Juan,2023,3,marzo,36
+San Juan,2023,4,abril,27
+San Juan,2023,5,mayo,32
+San Juan,2023,6,junio,34
+San Juan,2023,7,julio,57
+San Juan,2023,8,agosto,225
+San Juan,2023,9,septiembre,127
+San Juan,2023,10,octubre,165
+San Juan,2023,11,noviembre,283
+San Juan,2023,12,diciembre,165
+San Juan,2024,1,enero,156
+San Juan,2024,2,febrero,24
+San Juan,2024,3,marzo,44
+San Juan,2024,4,abril,55
+San Juan,2024,5,mayo,31
+San Juan,2024,6,junio,63
+San Juan,2024,7,julio,83
+San Juan,2024,8,agosto,107
+San Juan,2024,9,septiembre,296
+San Juan,2024,10,octubre,92
+San Juan,2024,11,noviembre,72
+San Juan,2024,12,diciembre,198
+San Juan,2025,1,enero,138
+San Juan,2025,2,febrero,35
+San Juan,2025,3,marzo,28
+San Juan,2025,4,abril,37
+San Juan,2025,5,mayo,29
+San Juan,2025,6,junio,36
+San Juan,2025,7,julio,87
+San Juan,2025,8,agosto,147
+San Juan,2025,9,septiembre,100
+San Juan,2025,10,octubre,112
+San Juan,2025,11,noviembre,85
+San Juan,2025,12,diciembre,53
+San Juan,2026,1,enero,88
+San Juan,2026,2,febrero,40
+San Juan,2026,3,marzo,\N
+San Juan,2026,4,abril,\N
+San Juan,2026,5,mayo,\N
+San Juan,2026,6,junio,\N
+San Juan,2026,7,julio,\N
+San Juan,2026,8,agosto,\N
+San Juan,2026,9,septiembre,\N
+San Juan,2026,10,octubre,\N
+San Juan,2026,11,noviembre,\N
+San Juan,2026,12,diciembre,\N
+San Luis,2015,1,enero,71
+San Luis,2015,2,febrero,130
+San Luis,2015,3,marzo,46
+San Luis,2015,4,abril,13
+San Luis,2015,5,mayo,42
+San Luis,2015,6,junio,123
+San Luis,2015,7,julio,220
+San Luis,2015,8,agosto,277
+San Luis,2015,9,septiembre,323
+San Luis,2015,10,octubre,121
+San Luis,2015,11,noviembre,50
+San Luis,2015,12,diciembre,44
+San Luis,2016,1,enero,38
+San Luis,2016,2,febrero,53
+San Luis,2016,3,marzo,55
+San Luis,2016,4,abril,8
+San Luis,2016,5,mayo,5
+San Luis,2016,6,junio,73
+San Luis,2016,7,julio,87
+San Luis,2016,8,agosto,1115
+San Luis,2016,9,septiembre,885
+San Luis,2016,10,octubre,186
+San Luis,2016,11,noviembre,281
+San Luis,2016,12,diciembre,825
+San Luis,2017,1,enero,1461
+San Luis,2017,2,febrero,81
+San Luis,2017,3,marzo,72
+San Luis,2017,4,abril,12
+San Luis,2017,5,mayo,11
+San Luis,2017,6,junio,96
+San Luis,2017,7,julio,86
+San Luis,2017,8,agosto,410
+San Luis,2017,9,septiembre,436
+San Luis,2017,10,octubre,2886
+San Luis,2017,11,noviembre,473
+San Luis,2017,12,diciembre,234
+San Luis,2018,1,enero,518
+San Luis,2018,2,febrero,213
+San Luis,2018,3,marzo,687
+San Luis,2018,4,abril,20
+San Luis,2018,5,mayo,142
+San Luis,2018,6,junio,92
+San Luis,2018,7,julio,122
+San Luis,2018,8,agosto,1718
+San Luis,2018,9,septiembre,238
+San Luis,2018,10,octubre,886
+San Luis,2018,11,noviembre,149
+San Luis,2018,12,diciembre,380
+San Luis,2019,1,enero,36
+San Luis,2019,2,febrero,50
+San Luis,2019,3,marzo,328
+San Luis,2019,4,abril,19
+San Luis,2019,5,mayo,12
+San Luis,2019,6,junio,30
+San Luis,2019,7,julio,115
+San Luis,2019,8,agosto,695
+San Luis,2019,9,septiembre,355
+San Luis,2019,10,octubre,277
+San Luis,2019,11,noviembre,441
+San Luis,2019,12,diciembre,223
+San Luis,2020,1,enero,145
+San Luis,2020,2,febrero,69
+San Luis,2020,3,marzo,338
+San Luis,2020,4,abril,7
+San Luis,2020,5,mayo,160
+San Luis,2020,6,junio,37
+San Luis,2020,7,julio,79
+San Luis,2020,8,agosto,481
+San Luis,2020,9,septiembre,2178
+San Luis,2020,10,octubre,2168
+San Luis,2020,11,noviembre,1585
+San Luis,2020,12,diciembre,750
+San Luis,2021,1,enero,61
+San Luis,2021,2,febrero,64
+San Luis,2021,3,marzo,654
+San Luis,2021,4,abril,19
+San Luis,2021,5,mayo,13
+San Luis,2021,6,junio,27
+San Luis,2021,7,julio,63
+San Luis,2021,8,agosto,288
+San Luis,2021,9,septiembre,158
+San Luis,2021,10,octubre,955
+San Luis,2021,11,noviembre,138
+San Luis,2021,12,diciembre,15
+San Luis,2022,1,enero,761
+San Luis,2022,2,febrero,63
+San Luis,2022,3,marzo,44
+San Luis,2022,4,abril,78
+San Luis,2022,5,mayo,66
+San Luis,2022,6,junio,43
+San Luis,2022,7,julio,188
+San Luis,2022,8,agosto,229
+San Luis,2022,9,septiembre,1272
+San Luis,2022,10,octubre,747
+San Luis,2022,11,noviembre,206
+San Luis,2022,12,diciembre,1126
+San Luis,2023,1,enero,894
+San Luis,2023,2,febrero,40
+San Luis,2023,3,marzo,217
+San Luis,2023,4,abril,26
+San Luis,2023,5,mayo,42
+San Luis,2023,6,junio,31
+San Luis,2023,7,julio,30
+San Luis,2023,8,agosto,709
+San Luis,2023,9,septiembre,313
+San Luis,2023,10,octubre,943
+San Luis,2023,11,noviembre,304
+San Luis,2023,12,diciembre,77
+San Luis,2024,1,enero,72
+San Luis,2024,2,febrero,48
+San Luis,2024,3,marzo,52
+San Luis,2024,4,abril,22
+San Luis,2024,5,mayo,24
+San Luis,2024,6,junio,14
+San Luis,2024,7,julio,240
+San Luis,2024,8,agosto,137
+San Luis,2024,9,septiembre,2732
+San Luis,2024,10,octubre,367
+San Luis,2024,11,noviembre,113
+San Luis,2024,12,diciembre,134
+San Luis,2025,1,enero,48
+San Luis,2025,2,febrero,372
+San Luis,2025,3,marzo,27
+San Luis,2025,4,abril,17
+San Luis,2025,5,mayo,23
+San Luis,2025,6,junio,55
+San Luis,2025,7,julio,34
+San Luis,2025,8,agosto,304
+San Luis,2025,9,septiembre,232
+San Luis,2025,10,octubre,130
+San Luis,2025,11,noviembre,221
+San Luis,2025,12,diciembre,517
+San Luis,2026,1,enero,165
+San Luis,2026,2,febrero,31
+San Luis,2026,3,marzo,\N
+San Luis,2026,4,abril,\N
+San Luis,2026,5,mayo,\N
+San Luis,2026,6,junio,\N
+San Luis,2026,7,julio,\N
+San Luis,2026,8,agosto,\N
+San Luis,2026,9,septiembre,\N
+San Luis,2026,10,octubre,\N
+San Luis,2026,11,noviembre,\N
+San Luis,2026,12,diciembre,\N
+Santa Cruz,2015,1,enero,61
+Santa Cruz,2015,2,febrero,18
+Santa Cruz,2015,3,marzo,41
+Santa Cruz,2015,4,abril,14
+Santa Cruz,2015,5,mayo,20
+Santa Cruz,2015,6,junio,24
+Santa Cruz,2015,7,julio,12
+Santa Cruz,2015,8,agosto,11
+Santa Cruz,2015,9,septiembre,50
+Santa Cruz,2015,10,octubre,28
+Santa Cruz,2015,11,noviembre,32
+Santa Cruz,2015,12,diciembre,58
+Santa Cruz,2016,1,enero,108
+Santa Cruz,2016,2,febrero,34
+Santa Cruz,2016,3,marzo,51
+Santa Cruz,2016,4,abril,25
+Santa Cruz,2016,5,mayo,25
+Santa Cruz,2016,6,junio,111
+Santa Cruz,2016,7,julio,15
+Santa Cruz,2016,8,agosto,13
+Santa Cruz,2016,9,septiembre,45
+Santa Cruz,2016,10,octubre,42
+Santa Cruz,2016,11,noviembre,29
+Santa Cruz,2016,12,diciembre,9
+Santa Cruz,2017,1,enero,21
+Santa Cruz,2017,2,febrero,29
+Santa Cruz,2017,3,marzo,13
+Santa Cruz,2017,4,abril,12
+Santa Cruz,2017,5,mayo,10
+Santa Cruz,2017,6,junio,8
+Santa Cruz,2017,7,julio,14
+Santa Cruz,2017,8,agosto,10
+Santa Cruz,2017,9,septiembre,33
+Santa Cruz,2017,10,octubre,19
+Santa Cruz,2017,11,noviembre,11
+Santa Cruz,2017,12,diciembre,35
+Santa Cruz,2018,1,enero,34
+Santa Cruz,2018,2,febrero,83
+Santa Cruz,2018,3,marzo,30
+Santa Cruz,2018,4,abril,47
+Santa Cruz,2018,5,mayo,102
+Santa Cruz,2018,6,junio,14
+Santa Cruz,2018,7,julio,25
+Santa Cruz,2018,8,agosto,24
+Santa Cruz,2018,9,septiembre,27
+Santa Cruz,2018,10,octubre,26
+Santa Cruz,2018,11,noviembre,31
+Santa Cruz,2018,12,diciembre,50
+Santa Cruz,2019,1,enero,43
+Santa Cruz,2019,2,febrero,108
+Santa Cruz,2019,3,marzo,29
+Santa Cruz,2019,4,abril,17
+Santa Cruz,2019,5,mayo,16
+Santa Cruz,2019,6,junio,15
+Santa Cruz,2019,7,julio,21
+Santa Cruz,2019,8,agosto,40
+Santa Cruz,2019,9,septiembre,25
+Santa Cruz,2019,10,octubre,72
+Santa Cruz,2019,11,noviembre,48
+Santa Cruz,2019,12,diciembre,15
+Santa Cruz,2020,1,enero,33
+Santa Cruz,2020,2,febrero,11
+Santa Cruz,2020,3,marzo,23
+Santa Cruz,2020,4,abril,38
+Santa Cruz,2020,5,mayo,9
+Santa Cruz,2020,6,junio,7
+Santa Cruz,2020,7,julio,7
+Santa Cruz,2020,8,agosto,13
+Santa Cruz,2020,9,septiembre,16
+Santa Cruz,2020,10,octubre,20
+Santa Cruz,2020,11,noviembre,14
+Santa Cruz,2020,12,diciembre,13
+Santa Cruz,2021,1,enero,101
+Santa Cruz,2021,2,febrero,43
+Santa Cruz,2021,3,marzo,39
+Santa Cruz,2021,4,abril,12
+Santa Cruz,2021,5,mayo,13
+Santa Cruz,2021,6,junio,24
+Santa Cruz,2021,7,julio,23
+Santa Cruz,2021,8,agosto,18
+Santa Cruz,2021,9,septiembre,23
+Santa Cruz,2021,10,octubre,18
+Santa Cruz,2021,11,noviembre,8
+Santa Cruz,2021,12,diciembre,4
+Santa Cruz,2022,1,enero,19
+Santa Cruz,2022,2,febrero,11
+Santa Cruz,2022,3,marzo,82
+Santa Cruz,2022,4,abril,24
+Santa Cruz,2022,5,mayo,11
+Santa Cruz,2022,6,junio,17
+Santa Cruz,2022,7,julio,11
+Santa Cruz,2022,8,agosto,5
+Santa Cruz,2022,9,septiembre,14
+Santa Cruz,2022,10,octubre,19
+Santa Cruz,2022,11,noviembre,54
+Santa Cruz,2022,12,diciembre,98
+Santa Cruz,2023,1,enero,20
+Santa Cruz,2023,2,febrero,28
+Santa Cruz,2023,3,marzo,27
+Santa Cruz,2023,4,abril,21
+Santa Cruz,2023,5,mayo,43
+Santa Cruz,2023,6,junio,3
+Santa Cruz,2023,7,julio,9
+Santa Cruz,2023,8,agosto,4
+Santa Cruz,2023,9,septiembre,5
+Santa Cruz,2023,10,octubre,13
+Santa Cruz,2023,11,noviembre,8
+Santa Cruz,2023,12,diciembre,33
+Santa Cruz,2024,1,enero,157
+Santa Cruz,2024,2,febrero,95
+Santa Cruz,2024,3,marzo,18
+Santa Cruz,2024,4,abril,23
+Santa Cruz,2024,5,mayo,6
+Santa Cruz,2024,6,junio,2
+Santa Cruz,2024,7,julio,6
+Santa Cruz,2024,8,agosto,5
+Santa Cruz,2024,9,septiembre,3
+Santa Cruz,2024,10,octubre,10
+Santa Cruz,2024,11,noviembre,10
+Santa Cruz,2024,12,diciembre,16
+Santa Cruz,2025,1,enero,11
+Santa Cruz,2025,2,febrero,73
+Santa Cruz,2025,3,marzo,15
+Santa Cruz,2025,4,abril,30
+Santa Cruz,2025,5,mayo,30
+Santa Cruz,2025,6,junio,17
+Santa Cruz,2025,7,julio,27
+Santa Cruz,2025,8,agosto,28
+Santa Cruz,2025,9,septiembre,36
+Santa Cruz,2025,10,octubre,11
+Santa Cruz,2025,11,noviembre,25
+Santa Cruz,2025,12,diciembre,13
+Santa Cruz,2026,1,enero,129
+Santa Cruz,2026,2,febrero,43
+Santa Cruz,2026,3,marzo,\N
+Santa Cruz,2026,4,abril,\N
+Santa Cruz,2026,5,mayo,\N
+Santa Cruz,2026,6,junio,\N
+Santa Cruz,2026,7,julio,\N
+Santa Cruz,2026,8,agosto,\N
+Santa Cruz,2026,9,septiembre,\N
+Santa Cruz,2026,10,octubre,\N
+Santa Cruz,2026,11,noviembre,\N
+Santa Cruz,2026,12,diciembre,\N
+Santa Fe,2015,1,enero,199
+Santa Fe,2015,2,febrero,274
+Santa Fe,2015,3,marzo,622
+Santa Fe,2015,4,abril,2285
+Santa Fe,2015,5,mayo,1405
+Santa Fe,2015,6,junio,2550
+Santa Fe,2015,7,julio,7583
+Santa Fe,2015,8,agosto,4430
+Santa Fe,2015,9,septiembre,4403
+Santa Fe,2015,10,octubre,1643
+Santa Fe,2015,11,noviembre,638
+Santa Fe,2015,12,diciembre,293
+Santa Fe,2016,1,enero,642
+Santa Fe,2016,2,febrero,540
+Santa Fe,2016,3,marzo,1413
+Santa Fe,2016,4,abril,219
+Santa Fe,2016,5,mayo,310
+Santa Fe,2016,6,junio,1074
+Santa Fe,2016,7,julio,2091
+Santa Fe,2016,8,agosto,5250
+Santa Fe,2016,9,septiembre,4409
+Santa Fe,2016,10,octubre,699
+Santa Fe,2016,11,noviembre,707
+Santa Fe,2016,12,diciembre,308
+Santa Fe,2017,1,enero,262
+Santa Fe,2017,2,febrero,204
+Santa Fe,2017,3,marzo,304
+Santa Fe,2017,4,abril,636
+Santa Fe,2017,5,mayo,384
+Santa Fe,2017,6,junio,1350
+Santa Fe,2017,7,julio,3316
+Santa Fe,2017,8,agosto,3792
+Santa Fe,2017,9,septiembre,1815
+Santa Fe,2017,10,octubre,1256
+Santa Fe,2017,11,noviembre,2308
+Santa Fe,2017,12,diciembre,1855
+Santa Fe,2018,1,enero,2364
+Santa Fe,2018,2,febrero,3206
+Santa Fe,2018,3,marzo,3597
+Santa Fe,2018,4,abril,2423
+Santa Fe,2018,5,mayo,532
+Santa Fe,2018,6,junio,1602
+Santa Fe,2018,7,julio,1814
+Santa Fe,2018,8,agosto,8264
+Santa Fe,2018,9,septiembre,4210
+Santa Fe,2018,10,octubre,1176
+Santa Fe,2018,11,noviembre,748
+Santa Fe,2018,12,diciembre,817
+Santa Fe,2019,1,enero,63
+Santa Fe,2019,2,febrero,252
+Santa Fe,2019,3,marzo,285
+Santa Fe,2019,4,abril,331
+Santa Fe,2019,5,mayo,172
+Santa Fe,2019,6,junio,508
+Santa Fe,2019,7,julio,1428
+Santa Fe,2019,8,agosto,4702
+Santa Fe,2019,9,septiembre,4670
+Santa Fe,2019,10,octubre,1263
+Santa Fe,2019,11,noviembre,604
+Santa Fe,2019,12,diciembre,744
+Santa Fe,2020,1,enero,851
+Santa Fe,2020,2,febrero,2580
+Santa Fe,2020,3,marzo,4459
+Santa Fe,2020,4,abril,5348
+Santa Fe,2020,5,mayo,6277
+Santa Fe,2020,6,junio,3928
+Santa Fe,2020,7,julio,10957
+Santa Fe,2020,8,agosto,21846
+Santa Fe,2020,9,septiembre,13475
+Santa Fe,2020,10,octubre,4937
+Santa Fe,2020,11,noviembre,2631
+Santa Fe,2020,12,diciembre,1448
+Santa Fe,2021,1,enero,1272
+Santa Fe,2021,2,febrero,861
+Santa Fe,2021,3,marzo,867
+Santa Fe,2021,4,abril,653
+Santa Fe,2021,5,mayo,1035
+Santa Fe,2021,6,junio,708
+Santa Fe,2021,7,julio,5197
+Santa Fe,2021,8,agosto,8255
+Santa Fe,2021,9,septiembre,4532
+Santa Fe,2021,10,octubre,3124
+Santa Fe,2021,11,noviembre,982
+Santa Fe,2021,12,diciembre,885
+Santa Fe,2022,1,enero,6052
+Santa Fe,2022,2,febrero,4078
+Santa Fe,2022,3,marzo,690
+Santa Fe,2022,4,abril,632
+Santa Fe,2022,5,mayo,883
+Santa Fe,2022,6,junio,1588
+Santa Fe,2022,7,julio,2975
+Santa Fe,2022,8,agosto,6181
+Santa Fe,2022,9,septiembre,7132
+Santa Fe,2022,10,octubre,3324
+Santa Fe,2022,11,noviembre,2857
+Santa Fe,2022,12,diciembre,1772
+Santa Fe,2023,1,enero,1444
+Santa Fe,2023,2,febrero,1173
+Santa Fe,2023,3,marzo,876
+Santa Fe,2023,4,abril,768
+Santa Fe,2023,5,mayo,850
+Santa Fe,2023,6,junio,813
+Santa Fe,2023,7,julio,1409
+Santa Fe,2023,8,agosto,4465
+Santa Fe,2023,9,septiembre,1922
+Santa Fe,2023,10,octubre,1833
+Santa Fe,2023,11,noviembre,723
+Santa Fe,2023,12,diciembre,342
+Santa Fe,2024,1,enero,381
+Santa Fe,2024,2,febrero,456
+Santa Fe,2024,3,marzo,372
+Santa Fe,2024,4,abril,198
+Santa Fe,2024,5,mayo,299
+Santa Fe,2024,6,junio,716
+Santa Fe,2024,7,julio,2307
+Santa Fe,2024,8,agosto,6149
+Santa Fe,2024,9,septiembre,6805
+Santa Fe,2024,10,octubre,3912
+Santa Fe,2024,11,noviembre,1377
+Santa Fe,2024,12,diciembre,1211
+Santa Fe,2025,1,enero,4568
+Santa Fe,2025,2,febrero,4895
+Santa Fe,2025,3,marzo,2321
+Santa Fe,2025,4,abril,1987
+Santa Fe,2025,5,mayo,1288
+Santa Fe,2025,6,junio,1429
+Santa Fe,2025,7,julio,3922
+Santa Fe,2025,8,agosto,7518
+Santa Fe,2025,9,septiembre,3112
+Santa Fe,2025,10,octubre,2162
+Santa Fe,2025,11,noviembre,742
+Santa Fe,2025,12,diciembre,464
+Santa Fe,2026,1,enero,527
+Santa Fe,2026,2,febrero,528
+Santa Fe,2026,3,marzo,\N
+Santa Fe,2026,4,abril,\N
+Santa Fe,2026,5,mayo,\N
+Santa Fe,2026,6,junio,\N
+Santa Fe,2026,7,julio,\N
+Santa Fe,2026,8,agosto,\N
+Santa Fe,2026,9,septiembre,\N
+Santa Fe,2026,10,octubre,\N
+Santa Fe,2026,11,noviembre,\N
+Santa Fe,2026,12,diciembre,\N
+Santiago del Estero,2015,1,enero,184
+Santiago del Estero,2015,2,febrero,189
+Santiago del Estero,2015,3,marzo,298
+Santiago del Estero,2015,4,abril,374
+Santiago del Estero,2015,5,mayo,195
+Santiago del Estero,2015,6,junio,602
+Santiago del Estero,2015,7,julio,2775
+Santiago del Estero,2015,8,agosto,3853
+Santiago del Estero,2015,9,septiembre,3412
+Santiago del Estero,2015,10,octubre,2356
+Santiago del Estero,2015,11,noviembre,495
+Santiago del Estero,2015,12,diciembre,352
+Santiago del Estero,2016,1,enero,1011
+Santiago del Estero,2016,2,febrero,173
+Santiago del Estero,2016,3,marzo,647
+Santiago del Estero,2016,4,abril,40
+Santiago del Estero,2016,5,mayo,160
+Santiago del Estero,2016,6,junio,611
+Santiago del Estero,2016,7,julio,1481
+Santiago del Estero,2016,8,agosto,6626
+Santiago del Estero,2016,9,septiembre,5152
+Santiago del Estero,2016,10,octubre,1235
+Santiago del Estero,2016,11,noviembre,1328
+Santiago del Estero,2016,12,diciembre,476
+Santiago del Estero,2017,1,enero,296
+Santiago del Estero,2017,2,febrero,133
+Santiago del Estero,2017,3,marzo,281
+Santiago del Estero,2017,4,abril,264
+Santiago del Estero,2017,5,mayo,198
+Santiago del Estero,2017,6,junio,966
+Santiago del Estero,2017,7,julio,3105
+Santiago del Estero,2017,8,agosto,4642
+Santiago del Estero,2017,9,septiembre,4429
+Santiago del Estero,2017,10,octubre,2173
+Santiago del Estero,2017,11,noviembre,1918
+Santiago del Estero,2017,12,diciembre,501
+Santiago del Estero,2018,1,enero,434
+Santiago del Estero,2018,2,febrero,564
+Santiago del Estero,2018,3,marzo,970
+Santiago del Estero,2018,4,abril,812
+Santiago del Estero,2018,5,mayo,135
+Santiago del Estero,2018,6,junio,485
+Santiago del Estero,2018,7,julio,1159
+Santiago del Estero,2018,8,agosto,5560
+Santiago del Estero,2018,9,septiembre,3565
+Santiago del Estero,2018,10,octubre,799
+Santiago del Estero,2018,11,noviembre,397
+Santiago del Estero,2018,12,diciembre,259
+Santiago del Estero,2019,1,enero,79
+Santiago del Estero,2019,2,febrero,145
+Santiago del Estero,2019,3,marzo,111
+Santiago del Estero,2019,4,abril,62
+Santiago del Estero,2019,5,mayo,71
+Santiago del Estero,2019,6,junio,310
+Santiago del Estero,2019,7,julio,1302
+Santiago del Estero,2019,8,agosto,4815
+Santiago del Estero,2019,9,septiembre,5413
+Santiago del Estero,2019,10,octubre,2660
+Santiago del Estero,2019,11,noviembre,542
+Santiago del Estero,2019,12,diciembre,466
+Santiago del Estero,2020,1,enero,486
+Santiago del Estero,2020,2,febrero,443
+Santiago del Estero,2020,3,marzo,938
+Santiago del Estero,2020,4,abril,825
+Santiago del Estero,2020,5,mayo,1611
+Santiago del Estero,2020,6,junio,1542
+Santiago del Estero,2020,7,julio,3654
+Santiago del Estero,2020,8,agosto,7360
+Santiago del Estero,2020,9,septiembre,7421
+Santiago del Estero,2020,10,octubre,2711
+Santiago del Estero,2020,11,noviembre,1730
+Santiago del Estero,2020,12,diciembre,740
+Santiago del Estero,2021,1,enero,331
+Santiago del Estero,2021,2,febrero,162
+Santiago del Estero,2021,3,marzo,281
+Santiago del Estero,2021,4,abril,273
+Santiago del Estero,2021,5,mayo,565
+Santiago del Estero,2021,6,junio,592
+Santiago del Estero,2021,7,julio,2802
+Santiago del Estero,2021,8,agosto,4430
+Santiago del Estero,2021,9,septiembre,3234
+Santiago del Estero,2021,10,octubre,3556
+Santiago del Estero,2021,11,noviembre,406
+Santiago del Estero,2021,12,diciembre,189
+Santiago del Estero,2022,1,enero,847
+Santiago del Estero,2022,2,febrero,339
+Santiago del Estero,2022,3,marzo,167
+Santiago del Estero,2022,4,abril,273
+Santiago del Estero,2022,5,mayo,503
+Santiago del Estero,2022,6,junio,649
+Santiago del Estero,2022,7,julio,1537
+Santiago del Estero,2022,8,agosto,4136
+Santiago del Estero,2022,9,septiembre,4477
+Santiago del Estero,2022,10,octubre,3689
+Santiago del Estero,2022,11,noviembre,2151
+Santiago del Estero,2022,12,diciembre,813
+Santiago del Estero,2023,1,enero,438
+Santiago del Estero,2023,2,febrero,168
+Santiago del Estero,2023,3,marzo,273
+Santiago del Estero,2023,4,abril,107
+Santiago del Estero,2023,5,mayo,213
+Santiago del Estero,2023,6,junio,269
+Santiago del Estero,2023,7,julio,1137
+Santiago del Estero,2023,8,agosto,2756
+Santiago del Estero,2023,9,septiembre,1971
+Santiago del Estero,2023,10,octubre,1693
+Santiago del Estero,2023,11,noviembre,477
+Santiago del Estero,2023,12,diciembre,209
+Santiago del Estero,2024,1,enero,380
+Santiago del Estero,2024,2,febrero,381
+Santiago del Estero,2024,3,marzo,261
+Santiago del Estero,2024,4,abril,96
+Santiago del Estero,2024,5,mayo,183
+Santiago del Estero,2024,6,junio,323
+Santiago del Estero,2024,7,julio,917
+Santiago del Estero,2024,8,agosto,3351
+Santiago del Estero,2024,9,septiembre,3075
+Santiago del Estero,2024,10,octubre,1557
+Santiago del Estero,2024,11,noviembre,514
+Santiago del Estero,2024,12,diciembre,559
+Santiago del Estero,2025,1,enero,805
+Santiago del Estero,2025,2,febrero,799
+Santiago del Estero,2025,3,marzo,325
+Santiago del Estero,2025,4,abril,332
+Santiago del Estero,2025,5,mayo,228
+Santiago del Estero,2025,6,junio,625
+Santiago del Estero,2025,7,julio,1046
+Santiago del Estero,2025,8,agosto,3502
+Santiago del Estero,2025,9,septiembre,3768
+Santiago del Estero,2025,10,octubre,2765
+Santiago del Estero,2025,11,noviembre,1420
+Santiago del Estero,2025,12,diciembre,323
+Santiago del Estero,2026,1,enero,188
+Santiago del Estero,2026,2,febrero,312
+Santiago del Estero,2026,3,marzo,\N
+Santiago del Estero,2026,4,abril,\N
+Santiago del Estero,2026,5,mayo,\N
+Santiago del Estero,2026,6,junio,\N
+Santiago del Estero,2026,7,julio,\N
+Santiago del Estero,2026,8,agosto,\N
+Santiago del Estero,2026,9,septiembre,\N
+Santiago del Estero,2026,10,octubre,\N
+Santiago del Estero,2026,11,noviembre,\N
+Santiago del Estero,2026,12,diciembre,\N
+Tierra del Fuego,2015,1,enero,8
+Tierra del Fuego,2015,2,febrero,7
+Tierra del Fuego,2015,3,marzo,6
+Tierra del Fuego,2015,4,abril,17
+Tierra del Fuego,2015,5,mayo,11
+Tierra del Fuego,2015,6,junio,9
+Tierra del Fuego,2015,7,julio,15
+Tierra del Fuego,2015,8,agosto,1
+Tierra del Fuego,2015,9,septiembre,11
+Tierra del Fuego,2015,10,octubre,11
+Tierra del Fuego,2015,11,noviembre,5
+Tierra del Fuego,2015,12,diciembre,18
+Tierra del Fuego,2016,1,enero,9
+Tierra del Fuego,2016,2,febrero,2
+Tierra del Fuego,2016,3,marzo,19
+Tierra del Fuego,2016,4,abril,7
+Tierra del Fuego,2016,5,mayo,34
+Tierra del Fuego,2016,6,junio,12
+Tierra del Fuego,2016,7,julio,9
+Tierra del Fuego,2016,8,agosto,7
+Tierra del Fuego,2016,9,septiembre,1
+Tierra del Fuego,2016,10,octubre,19
+Tierra del Fuego,2016,11,noviembre,9
+Tierra del Fuego,2016,12,diciembre,1
+Tierra del Fuego,2017,1,enero,4
+Tierra del Fuego,2017,2,febrero,9
+Tierra del Fuego,2017,3,marzo,10
+Tierra del Fuego,2017,4,abril,2
+Tierra del Fuego,2017,5,mayo,16
+Tierra del Fuego,2017,6,junio,11
+Tierra del Fuego,2017,7,julio,7
+Tierra del Fuego,2017,8,agosto,6
+Tierra del Fuego,2017,9,septiembre,105
+Tierra del Fuego,2017,10,octubre,0
+Tierra del Fuego,2017,11,noviembre,2
+Tierra del Fuego,2017,12,diciembre,6
+Tierra del Fuego,2018,1,enero,10
+Tierra del Fuego,2018,2,febrero,7
+Tierra del Fuego,2018,3,marzo,15
+Tierra del Fuego,2018,4,abril,2
+Tierra del Fuego,2018,5,mayo,2
+Tierra del Fuego,2018,6,junio,8
+Tierra del Fuego,2018,7,julio,6
+Tierra del Fuego,2018,8,agosto,14
+Tierra del Fuego,2018,9,septiembre,13
+Tierra del Fuego,2018,10,octubre,8
+Tierra del Fuego,2018,11,noviembre,22
+Tierra del Fuego,2018,12,diciembre,9
+Tierra del Fuego,2019,1,enero,4
+Tierra del Fuego,2019,2,febrero,13
+Tierra del Fuego,2019,3,marzo,5
+Tierra del Fuego,2019,4,abril,4
+Tierra del Fuego,2019,5,mayo,18
+Tierra del Fuego,2019,6,junio,20
+Tierra del Fuego,2019,7,julio,20
+Tierra del Fuego,2019,8,agosto,54
+Tierra del Fuego,2019,9,septiembre,2
+Tierra del Fuego,2019,10,octubre,3
+Tierra del Fuego,2019,11,noviembre,32
+Tierra del Fuego,2019,12,diciembre,3
+Tierra del Fuego,2020,1,enero,1
+Tierra del Fuego,2020,2,febrero,2
+Tierra del Fuego,2020,3,marzo,4
+Tierra del Fuego,2020,4,abril,3
+Tierra del Fuego,2020,5,mayo,0
+Tierra del Fuego,2020,6,junio,3
+Tierra del Fuego,2020,7,julio,2
+Tierra del Fuego,2020,8,agosto,3
+Tierra del Fuego,2020,9,septiembre,0
+Tierra del Fuego,2020,10,octubre,2
+Tierra del Fuego,2020,11,noviembre,5
+Tierra del Fuego,2020,12,diciembre,15
+Tierra del Fuego,2021,1,enero,2
+Tierra del Fuego,2021,2,febrero,3
+Tierra del Fuego,2021,3,marzo,2
+Tierra del Fuego,2021,4,abril,0
+Tierra del Fuego,2021,5,mayo,2
+Tierra del Fuego,2021,6,junio,5
+Tierra del Fuego,2021,7,julio,3
+Tierra del Fuego,2021,8,agosto,1
+Tierra del Fuego,2021,9,septiembre,2
+Tierra del Fuego,2021,10,octubre,9
+Tierra del Fuego,2021,11,noviembre,1
+Tierra del Fuego,2021,12,diciembre,1
+Tierra del Fuego,2022,1,enero,2
+Tierra del Fuego,2022,2,febrero,5
+Tierra del Fuego,2022,3,marzo,0
+Tierra del Fuego,2022,4,abril,6
+Tierra del Fuego,2022,5,mayo,4
+Tierra del Fuego,2022,6,junio,1
+Tierra del Fuego,2022,7,julio,7
+Tierra del Fuego,2022,8,agosto,1
+Tierra del Fuego,2022,9,septiembre,4
+Tierra del Fuego,2022,10,octubre,0
+Tierra del Fuego,2022,11,noviembre,2
+Tierra del Fuego,2022,12,diciembre,1436
+Tierra del Fuego,2023,1,enero,7
+Tierra del Fuego,2023,2,febrero,5
+Tierra del Fuego,2023,3,marzo,3
+Tierra del Fuego,2023,4,abril,7
+Tierra del Fuego,2023,5,mayo,13
+Tierra del Fuego,2023,6,junio,5
+Tierra del Fuego,2023,7,julio,4
+Tierra del Fuego,2023,8,agosto,4
+Tierra del Fuego,2023,9,septiembre,2
+Tierra del Fuego,2023,10,octubre,1
+Tierra del Fuego,2023,11,noviembre,1
+Tierra del Fuego,2023,12,diciembre,4
+Tierra del Fuego,2024,1,enero,4
+Tierra del Fuego,2024,2,febrero,0
+Tierra del Fuego,2024,3,marzo,3
+Tierra del Fuego,2024,4,abril,0
+Tierra del Fuego,2024,5,mayo,1
+Tierra del Fuego,2024,6,junio,4
+Tierra del Fuego,2024,7,julio,7
+Tierra del Fuego,2024,8,agosto,1
+Tierra del Fuego,2024,9,septiembre,0
+Tierra del Fuego,2024,10,octubre,3
+Tierra del Fuego,2024,11,noviembre,0
+Tierra del Fuego,2024,12,diciembre,2
+Tierra del Fuego,2025,1,enero,5
+Tierra del Fuego,2025,2,febrero,2
+Tierra del Fuego,2025,3,marzo,1
+Tierra del Fuego,2025,4,abril,1
+Tierra del Fuego,2025,5,mayo,1
+Tierra del Fuego,2025,6,junio,1
+Tierra del Fuego,2025,7,julio,0
+Tierra del Fuego,2025,8,agosto,0
+Tierra del Fuego,2025,9,septiembre,5
+Tierra del Fuego,2025,10,octubre,0
+Tierra del Fuego,2025,11,noviembre,1
+Tierra del Fuego,2025,12,diciembre,0
+Tierra del Fuego,2026,1,enero,1
+Tierra del Fuego,2026,2,febrero,0
+Tierra del Fuego,2026,3,marzo,\N
+Tierra del Fuego,2026,4,abril,\N
+Tierra del Fuego,2026,5,mayo,\N
+Tierra del Fuego,2026,6,junio,\N
+Tierra del Fuego,2026,7,julio,\N
+Tierra del Fuego,2026,8,agosto,\N
+Tierra del Fuego,2026,9,septiembre,\N
+Tierra del Fuego,2026,10,octubre,\N
+Tierra del Fuego,2026,11,noviembre,\N
+Tierra del Fuego,2026,12,diciembre,\N
+Tucumán,2015,1,enero,15
+Tucumán,2015,2,febrero,0
+Tucumán,2015,3,marzo,1
+Tucumán,2015,4,abril,5
+Tucumán,2015,5,mayo,14
+Tucumán,2015,6,junio,94
+Tucumán,2015,7,julio,436
+Tucumán,2015,8,agosto,421
+Tucumán,2015,9,septiembre,798
+Tucumán,2015,10,octubre,380
+Tucumán,2015,11,noviembre,72
+Tucumán,2015,12,diciembre,29
+Tucumán,2016,1,enero,7
+Tucumán,2016,2,febrero,4
+Tucumán,2016,3,marzo,9
+Tucumán,2016,4,abril,4
+Tucumán,2016,5,mayo,0
+Tucumán,2016,6,junio,56
+Tucumán,2016,7,julio,256
+Tucumán,2016,8,agosto,923
+Tucumán,2016,9,septiembre,1067
+Tucumán,2016,10,octubre,500
+Tucumán,2016,11,noviembre,325
+Tucumán,2016,12,diciembre,30
+Tucumán,2017,1,enero,44
+Tucumán,2017,2,febrero,20
+Tucumán,2017,3,marzo,8
+Tucumán,2017,4,abril,3
+Tucumán,2017,5,mayo,4
+Tucumán,2017,6,junio,106
+Tucumán,2017,7,julio,570
+Tucumán,2017,8,agosto,1412
+Tucumán,2017,9,septiembre,1088
+Tucumán,2017,10,octubre,542
+Tucumán,2017,11,noviembre,152
+Tucumán,2017,12,diciembre,34
+Tucumán,2018,1,enero,8
+Tucumán,2018,2,febrero,11
+Tucumán,2018,3,marzo,18
+Tucumán,2018,4,abril,20
+Tucumán,2018,5,mayo,33
+Tucumán,2018,6,junio,389
+Tucumán,2018,7,julio,691
+Tucumán,2018,8,agosto,2044
+Tucumán,2018,9,septiembre,1432
+Tucumán,2018,10,octubre,206
+Tucumán,2018,11,noviembre,38
+Tucumán,2018,12,diciembre,16
+Tucumán,2019,1,enero,6
+Tucumán,2019,2,febrero,11
+Tucumán,2019,3,marzo,0
+Tucumán,2019,4,abril,3
+Tucumán,2019,5,mayo,9
+Tucumán,2019,6,junio,73
+Tucumán,2019,7,julio,333
+Tucumán,2019,8,agosto,929
+Tucumán,2019,9,septiembre,1010
+Tucumán,2019,10,octubre,591
+Tucumán,2019,11,noviembre,56
+Tucumán,2019,12,diciembre,92
+Tucumán,2020,1,enero,22
+Tucumán,2020,2,febrero,23
+Tucumán,2020,3,marzo,35
+Tucumán,2020,4,abril,32
+Tucumán,2020,5,mayo,183
+Tucumán,2020,6,junio,373
+Tucumán,2020,7,julio,1538
+Tucumán,2020,8,agosto,2254
+Tucumán,2020,9,septiembre,1729
+Tucumán,2020,10,octubre,688
+Tucumán,2020,11,noviembre,277
+Tucumán,2020,12,diciembre,136
+Tucumán,2021,1,enero,14
+Tucumán,2021,2,febrero,10
+Tucumán,2021,3,marzo,5
+Tucumán,2021,4,abril,10
+Tucumán,2021,5,mayo,66
+Tucumán,2021,6,junio,182
+Tucumán,2021,7,julio,1047
+Tucumán,2021,8,agosto,1602
+Tucumán,2021,9,septiembre,1015
+Tucumán,2021,10,octubre,729
+Tucumán,2021,11,noviembre,84
+Tucumán,2021,12,diciembre,22
+Tucumán,2022,1,enero,39
+Tucumán,2022,2,febrero,21
+Tucumán,2022,3,marzo,17
+Tucumán,2022,4,abril,32
+Tucumán,2022,5,mayo,71
+Tucumán,2022,6,junio,302
+Tucumán,2022,7,julio,764
+Tucumán,2022,8,agosto,1815
+Tucumán,2022,9,septiembre,1364
+Tucumán,2022,10,octubre,524
+Tucumán,2022,11,noviembre,551
+Tucumán,2022,12,diciembre,105
+Tucumán,2023,1,enero,63
+Tucumán,2023,2,febrero,28
+Tucumán,2023,3,marzo,30
+Tucumán,2023,4,abril,10
+Tucumán,2023,5,mayo,33
+Tucumán,2023,6,junio,150
+Tucumán,2023,7,julio,248
+Tucumán,2023,8,agosto,803
+Tucumán,2023,9,septiembre,468
+Tucumán,2023,10,octubre,618
+Tucumán,2023,11,noviembre,191
+Tucumán,2023,12,diciembre,8
+Tucumán,2024,1,enero,40
+Tucumán,2024,2,febrero,9
+Tucumán,2024,3,marzo,5
+Tucumán,2024,4,abril,8
+Tucumán,2024,5,mayo,8
+Tucumán,2024,6,junio,148
+Tucumán,2024,7,julio,675
+Tucumán,2024,8,agosto,1248
+Tucumán,2024,9,septiembre,1113
+Tucumán,2024,10,octubre,390
+Tucumán,2024,11,noviembre,69
+Tucumán,2024,12,diciembre,101
+Tucumán,2025,1,enero,47
+Tucumán,2025,2,febrero,64
+Tucumán,2025,3,marzo,14
+Tucumán,2025,4,abril,25
+Tucumán,2025,5,mayo,33
+Tucumán,2025,6,junio,210
+Tucumán,2025,7,julio,353
+Tucumán,2025,8,agosto,857
+Tucumán,2025,9,septiembre,915
+Tucumán,2025,10,octubre,636
+Tucumán,2025,11,noviembre,106
+Tucumán,2025,12,diciembre,38
+Tucumán,2026,1,enero,12
+Tucumán,2026,2,febrero,3
+Tucumán,2026,3,marzo,\N
+Tucumán,2026,4,abril,\N
+Tucumán,2026,5,mayo,\N
+Tucumán,2026,6,junio,\N
+Tucumán,2026,7,julio,\N
+Tucumán,2026,8,agosto,\N
+Tucumán,2026,9,septiembre,\N
+Tucumán,2026,10,octubre,\N
+Tucumán,2026,11,noviembre,\N
+Tucumán,2026,12,diciembre,\N

@@ -1,0 +1,241 @@
+jurisdiccion,ano,hectareas
+Buenos Aires,2017,52324.0
+Buenos Aires,2018,55036.0
+Buenos Aires,2019,24714.0
+Buenos Aires,2020,4643.0
+Buenos Aires,2021,7033.0
+Buenos Aires,2022,142.0
+Buenos Aires,2023,4523.0
+Buenos Aires,2024,525.0
+Buenos Aires,2025,14579.0
+Buenos Aires,2026,\N
+CABA,2017,\N
+CABA,2018,\N
+CABA,2019,\N
+CABA,2020,1.0
+CABA,2021,\N
+CABA,2022,\N
+CABA,2023,49.0
+CABA,2024,\N
+CABA,2025,\N
+CABA,2026,\N
+Catamarca,2017,17385.0
+Catamarca,2018,7261.0
+Catamarca,2019,12035.0
+Catamarca,2020,30612.0
+Catamarca,2021,11177.0
+Catamarca,2022,13816.0
+Catamarca,2023,9417.0
+Catamarca,2024,5489.0
+Catamarca,2025,5084.0
+Catamarca,2026,169.15
+Chaco,2017,3470.0
+Chaco,2018,3896.0
+Chaco,2019,3039.0
+Chaco,2020,27882.0
+Chaco,2021,2687.0
+Chaco,2022,12189.0
+Chaco,2023,1718.0
+Chaco,2024,\N
+Chaco,2025,52.0
+Chaco,2026,\N
+Chubut,2017,2566.0
+Chubut,2018,939.0
+Chubut,2019,13289.0
+Chubut,2020,6293.0
+Chubut,2021,17959.0
+Chubut,2022,80294.0
+Chubut,2023,18854.0
+Chubut,2024,10920.0
+Chubut,2025,88439.0
+Chubut,2026,32761.4
+Corrientes,2017,1443.0
+Corrientes,2018,21608.0
+Corrientes,2019,2464.0
+Corrientes,2020,45374.0
+Corrientes,2021,8897.0
+Corrientes,2022,88631.0
+Corrientes,2023,42881.0
+Corrientes,2024,21351.0
+Corrientes,2025,32973.0
+Corrientes,2026,124.5
+Córdoba,2017,34010.0
+Córdoba,2018,8745.0
+Córdoba,2019,16602.0
+Córdoba,2020,153595.0
+Córdoba,2021,57026.0
+Córdoba,2022,4246.0
+Córdoba,2023,24454.0
+Córdoba,2024,87091.0
+Córdoba,2025,9298.0
+Córdoba,2026,\N
+Entre Ríos,2017,\N
+Entre Ríos,2018,673.0
+Entre Ríos,2019,43.0
+Entre Ríos,2020,12768.0
+Entre Ríos,2021,26192.0
+Entre Ríos,2022,3186.0
+Entre Ríos,2023,4796.0
+Entre Ríos,2024,442.0
+Entre Ríos,2025,1639.0
+Entre Ríos,2026,2260.0
+Formosa,2017,5362.0
+Formosa,2018,3119.0
+Formosa,2019,14336.0
+Formosa,2020,30317.0
+Formosa,2021,18009.0
+Formosa,2022,8207.0
+Formosa,2023,30595.0
+Formosa,2024,15391.0
+Formosa,2025,4450.0
+Formosa,2026,700.0
+Jujuy,2017,1214.0
+Jujuy,2018,474.0
+Jujuy,2019,6019.0
+Jujuy,2020,37805.0
+Jujuy,2021,6043.0
+Jujuy,2022,18728.0
+Jujuy,2023,1757.0
+Jujuy,2024,2125.0
+Jujuy,2025,7321.0
+Jujuy,2026,0.2
+La Pampa,2017,552902.0
+La Pampa,2018,704125.0
+La Pampa,2019,154177.0
+La Pampa,2020,42329.0
+La Pampa,2021,29738.0
+La Pampa,2022,119718.0
+La Pampa,2023,64366.0
+La Pampa,2024,9041.0
+La Pampa,2025,169791.0
+La Pampa,2026,11295.54
+La Rioja,2017,131535.0
+La Rioja,2018,1514.0
+La Rioja,2019,2071.0
+La Rioja,2020,2397.0
+La Rioja,2021,21138.0
+La Rioja,2022,36904.0
+La Rioja,2023,10438.0
+La Rioja,2024,24336.0
+La Rioja,2025,7692.0
+La Rioja,2026,\N
+Mendoza,2017,419147.0
+Mendoza,2018,75393.0
+Mendoza,2019,65022.0
+Mendoza,2020,33345.0
+Mendoza,2021,19006.0
+Mendoza,2022,45038.0
+Mendoza,2023,108598.0
+Mendoza,2024,11287.0
+Mendoza,2025,49245.0
+Mendoza,2026,3880.0
+Misiones,2017,246.0
+Misiones,2018,323.0
+Misiones,2019,1049.0
+Misiones,2020,2200.0
+Misiones,2021,1213.0
+Misiones,2022,16050.0
+Misiones,2023,42.0
+Misiones,2024,107.0
+Misiones,2025,1732.0
+Misiones,2026,265.0
+Neuquén,2017,5197.0
+Neuquén,2018,2328.0
+Neuquén,2019,21614.0
+Neuquén,2020,25878.0
+Neuquén,2021,5823.0
+Neuquén,2022,126.0
+Neuquén,2023,31.0
+Neuquén,2024,3141.0
+Neuquén,2025,22435.0
+Neuquén,2026,810.95
+Río Negro,2017,347344.0
+Río Negro,2018,94804.0
+Río Negro,2019,99601.0
+Río Negro,2020,44540.0
+Río Negro,2021,29635.0
+Río Negro,2022,30680.0
+Río Negro,2023,30355.0
+Río Negro,2024,17172.0
+Río Negro,2025,10428.0
+Río Negro,2026,2.77
+Salta,2017,7062.0
+Salta,2018,1093.0
+Salta,2019,2254.0
+Salta,2020,71870.0
+Salta,2021,4601.0
+Salta,2022,125112.0
+Salta,2023,7012.0
+Salta,2024,11252.0
+Salta,2025,12901.0
+Salta,2026,\N
+San Juan,2017,20056.0
+San Juan,2018,16425.0
+San Juan,2019,667.0
+San Juan,2020,\N
+San Juan,2021,\N
+San Juan,2022,1321.0
+San Juan,2023,4204.0
+San Juan,2024,1088.0
+San Juan,2025,721.0
+San Juan,2026,9.0
+San Luis,2017,86842.0
+San Luis,2018,100712.0
+San Luis,2019,32278.0
+San Luis,2020,57199.0
+San Luis,2021,49314.0
+San Luis,2022,120556.0
+San Luis,2023,129186.0
+San Luis,2024,70686.0
+San Luis,2025,13550.0
+San Luis,2026,\N
+Santa Cruz,2017,472.0
+Santa Cruz,2018,4482.0
+Santa Cruz,2019,3845.0
+Santa Cruz,2020,302.0
+Santa Cruz,2021,2263.0
+Santa Cruz,2022,3220.0
+Santa Cruz,2023,205.0
+Santa Cruz,2024,2.0
+Santa Cruz,2025,1347.0
+Santa Cruz,2026,704.0
+Santa Fe,2017,\N
+Santa Fe,2018,749.0
+Santa Fe,2019,116.0
+Santa Fe,2020,315640.0
+Santa Fe,2021,103.0
+Santa Fe,2022,44138.0
+Santa Fe,2023,136.0
+Santa Fe,2024,\N
+Santa Fe,2025,\N
+Santa Fe,2026,\N
+Santiago del Estero,2017,7109.0
+Santiago del Estero,2018,105.0
+Santiago del Estero,2019,3980.0
+Santiago del Estero,2020,28978.0
+Santiago del Estero,2021,1619.0
+Santiago del Estero,2022,7283.0
+Santiago del Estero,2023,4232.0
+Santiago del Estero,2024,42.0
+Santiago del Estero,2025,375.0
+Santiago del Estero,2026,\N
+Tierra del Fuego,2017,\N
+Tierra del Fuego,2018,\N
+Tierra del Fuego,2019,189.0
+Tierra del Fuego,2020,1.0
+Tierra del Fuego,2021,9.0
+Tierra del Fuego,2022,8200.0
+Tierra del Fuego,2023,23.0
+Tierra del Fuego,2024,62.0
+Tierra del Fuego,2025,3.0
+Tierra del Fuego,2026,\N
+Tucumán,2017,886.0
+Tucumán,2018,6262.0
+Tucumán,2019,494.0
+Tucumán,2020,10190.0
+Tucumán,2021,3233.0
+Tucumán,2022,9437.0
+Tucumán,2023,3349.0
+Tucumán,2024,14909.0
+Tucumán,2025,12667.0
+Tucumán,2026,6.59

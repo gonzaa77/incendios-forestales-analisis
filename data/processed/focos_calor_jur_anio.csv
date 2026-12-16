@@ -1,0 +1,289 @@
+jurisdiccion,ano,cantidad_focos
+Buenos Aires,2015,8267
+Buenos Aires,2016,9029
+Buenos Aires,2017,8517
+Buenos Aires,2018,9163
+Buenos Aires,2019,8286
+Buenos Aires,2020,10123
+Buenos Aires,2021,10660
+Buenos Aires,2022,12908
+Buenos Aires,2023,10570
+Buenos Aires,2024,5851
+Buenos Aires,2025,6747
+Buenos Aires,2026,1918
+CABA,2015,3
+CABA,2016,6
+CABA,2017,0
+CABA,2018,2
+CABA,2019,1
+CABA,2020,5
+CABA,2021,1
+CABA,2022,1
+CABA,2023,6
+CABA,2024,0
+CABA,2025,5
+CABA,2026,2
+Catamarca,2015,722
+Catamarca,2016,1391
+Catamarca,2017,2888
+Catamarca,2018,993
+Catamarca,2019,1167
+Catamarca,2020,2338
+Catamarca,2021,1330
+Catamarca,2022,1734
+Catamarca,2023,804
+Catamarca,2024,770
+Catamarca,2025,870
+Catamarca,2026,58
+Chaco,2015,10698
+Chaco,2016,13931
+Chaco,2017,17456
+Chaco,2018,13254
+Chaco,2019,15201
+Chaco,2020,48378
+Chaco,2021,13714
+Chaco,2022,19565
+Chaco,2023,15843
+Chaco,2024,17546
+Chaco,2025,16213
+Chaco,2026,836
+Chubut,2015,6293
+Chubut,2016,2435
+Chubut,2017,219
+Chubut,2018,246
+Chubut,2019,921
+Chubut,2020,358
+Chubut,2021,859
+Chubut,2022,928
+Chubut,2023,702
+Chubut,2024,881
+Chubut,2025,2653
+Chubut,2026,8159
+Corrientes,2015,13002
+Corrientes,2016,14585
+Corrientes,2017,11143
+Corrientes,2018,13716
+Corrientes,2019,16957
+Corrientes,2020,41837
+Corrientes,2021,17225
+Corrientes,2022,45857
+Corrientes,2023,23928
+Corrientes,2024,14093
+Corrientes,2025,18984
+Corrientes,2026,1004
+Córdoba,2015,2532
+Córdoba,2016,2053
+Córdoba,2017,4738
+Córdoba,2018,3241
+Córdoba,2019,3141
+Córdoba,2020,15870
+Córdoba,2021,3735
+Córdoba,2022,5650
+Córdoba,2023,2655
+Córdoba,2024,6500
+Córdoba,2025,2539
+Córdoba,2026,202
+Entre Ríos,2015,4495
+Entre Ríos,2016,2363
+Entre Ríos,2017,1767
+Entre Ríos,2018,6804
+Entre Ríos,2019,6561
+Entre Ríos,2020,38093
+Entre Ríos,2021,12557
+Entre Ríos,2022,21756
+Entre Ríos,2023,10731
+Entre Ríos,2024,3235
+Entre Ríos,2025,5536
+Entre Ríos,2026,980
+Formosa,2015,16862
+Formosa,2016,23113
+Formosa,2017,22896
+Formosa,2018,20144
+Formosa,2019,18456
+Formosa,2020,77596
+Formosa,2021,19533
+Formosa,2022,41077
+Formosa,2023,27748
+Formosa,2024,23103
+Formosa,2025,12439
+Formosa,2026,2081
+Jujuy,2015,1228
+Jujuy,2016,1123
+Jujuy,2017,1330
+Jujuy,2018,802
+Jujuy,2019,1261
+Jujuy,2020,4025
+Jujuy,2021,1746
+Jujuy,2022,3417
+Jujuy,2023,917
+Jujuy,2024,999
+Jujuy,2025,1274
+Jujuy,2026,61
+La Pampa,2015,5846
+La Pampa,2016,9151
+La Pampa,2017,23980
+La Pampa,2018,14363
+La Pampa,2019,5886
+La Pampa,2020,2433
+La Pampa,2021,1766
+La Pampa,2022,5240
+La Pampa,2023,3011
+La Pampa,2024,2153
+La Pampa,2025,3493
+La Pampa,2026,361
+La Rioja,2015,649
+La Rioja,2016,1429
+La Rioja,2017,6240
+La Rioja,2018,667
+La Rioja,2019,813
+La Rioja,2020,1340
+La Rioja,2021,2521
+La Rioja,2022,2608
+La Rioja,2023,1403
+La Rioja,2024,2277
+La Rioja,2025,1328
+La Rioja,2026,45
+Mendoza,2015,2819
+Mendoza,2016,3471
+Mendoza,2017,6241
+Mendoza,2018,8641
+Mendoza,2019,3719
+Mendoza,2020,2965
+Mendoza,2021,2221
+Mendoza,2022,2603
+Mendoza,2023,2695
+Mendoza,2024,1817
+Mendoza,2025,3008
+Mendoza,2026,314
+Misiones,2015,3447
+Misiones,2016,5632
+Misiones,2017,5469
+Misiones,2018,5423
+Misiones,2019,5552
+Misiones,2020,7454
+Misiones,2021,5802
+Misiones,2022,5474
+Misiones,2023,3874
+Misiones,2024,4752
+Misiones,2025,3926
+Misiones,2026,322
+Neuquén,2015,2570
+Neuquén,2016,2980
+Neuquén,2017,2391
+Neuquén,2018,3169
+Neuquén,2019,4272
+Neuquén,2020,6354
+Neuquén,2021,5189
+Neuquén,2022,5717
+Neuquén,2023,4934
+Neuquén,2024,6074
+Neuquén,2025,8600
+Neuquén,2026,1180
+Río Negro,2015,4896
+Río Negro,2016,15997
+Río Negro,2017,9531
+Río Negro,2018,3648
+Río Negro,2019,4666
+Río Negro,2020,3893
+Río Negro,2021,2712
+Río Negro,2022,2338
+Río Negro,2023,2869
+Río Negro,2024,1646
+Río Negro,2025,3919
+Río Negro,2026,197
+Salta,2015,10152
+Salta,2016,12656
+Salta,2017,10853
+Salta,2018,7781
+Salta,2019,10363
+Salta,2020,17541
+Salta,2021,8497
+Salta,2022,39288
+Salta,2023,6589
+Salta,2024,5641
+Salta,2025,9241
+Salta,2026,197
+San Juan,2015,880
+San Juan,2016,1059
+San Juan,2017,2125
+San Juan,2018,2045
+San Juan,2019,1203
+San Juan,2020,1572
+San Juan,2021,1238
+San Juan,2022,1518
+San Juan,2023,1223
+San Juan,2024,1221
+San Juan,2025,887
+San Juan,2026,128
+San Luis,2015,1460
+San Luis,2016,3611
+San Luis,2017,6258
+San Luis,2018,5165
+San Luis,2019,2581
+San Luis,2020,7997
+San Luis,2021,2455
+San Luis,2022,4823
+San Luis,2023,3626
+San Luis,2024,3955
+San Luis,2025,1980
+San Luis,2026,196
+Santa Cruz,2015,369
+Santa Cruz,2016,507
+Santa Cruz,2017,215
+Santa Cruz,2018,493
+Santa Cruz,2019,449
+Santa Cruz,2020,204
+Santa Cruz,2021,326
+Santa Cruz,2022,365
+Santa Cruz,2023,214
+Santa Cruz,2024,351
+Santa Cruz,2025,316
+Santa Cruz,2026,172
+Santa Fe,2015,26325
+Santa Fe,2016,17662
+Santa Fe,2017,17482
+Santa Fe,2018,30753
+Santa Fe,2019,15022
+Santa Fe,2020,78737
+Santa Fe,2021,28371
+Santa Fe,2022,38164
+Santa Fe,2023,16618
+Santa Fe,2024,24183
+Santa Fe,2025,34408
+Santa Fe,2026,1055
+Santiago del Estero,2015,15085
+Santiago del Estero,2016,18940
+Santiago del Estero,2017,18906
+Santiago del Estero,2018,15139
+Santiago del Estero,2019,15976
+Santiago del Estero,2020,29461
+Santiago del Estero,2021,16821
+Santiago del Estero,2022,19581
+Santiago del Estero,2023,9711
+Santiago del Estero,2024,11597
+Santiago del Estero,2025,15938
+Santiago del Estero,2026,500
+Tierra del Fuego,2015,119
+Tierra del Fuego,2016,129
+Tierra del Fuego,2017,178
+Tierra del Fuego,2018,116
+Tierra del Fuego,2019,178
+Tierra del Fuego,2020,40
+Tierra del Fuego,2021,31
+Tierra del Fuego,2022,1468
+Tierra del Fuego,2023,56
+Tierra del Fuego,2024,25
+Tierra del Fuego,2025,17
+Tierra del Fuego,2026,1
+Tucumán,2015,2265
+Tucumán,2016,3181
+Tucumán,2017,3983
+Tucumán,2018,4906
+Tucumán,2019,3113
+Tucumán,2020,7290
+Tucumán,2021,4786
+Tucumán,2022,5605
+Tucumán,2023,2650
+Tucumán,2024,3814
+Tucumán,2025,3298
+Tucumán,2026,15
